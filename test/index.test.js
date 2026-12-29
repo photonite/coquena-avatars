@@ -14,7 +14,8 @@ test("every style has the same 58 animals in 8 colors", () => {
   for (const style of Object.values(styles)) {
     assert.deepEqual(Object.keys(style), Object.keys(face));
     assert.equal(Object.keys(style).length, 58);
-    for (const animal of Object.values(style)) {
+    for (const [name, animal] of Object.entries(style)) {
+      assert.equal(animal.name, name);
       const svgs = colors.map((color) => draw(animal, color));
       assert.equal(new Set(svgs).size, 8);
       for (const svg of svgs) assert.match(svg, /^<svg [^$]*<\/svg>$/); // no unfilled $ slots
@@ -25,9 +26,50 @@ test("every style has the same 58 animals in 8 colors", () => {
 test("seeds keep their avatar across releases and styles", () => {
   // If this fails, existing users' avatars change.
   for (const style of Object.values(styles)) {
-    assert.equal(avatar("user-123", { style }), draw(style["llama"], "green"));
+    assert.equal(avatar("user-123", { style }), draw(style["tatu-carreta"], "cyan"));
   }
   assert.equal(avatar(7, { style: face }), avatar("7", { style: face }));
+});
+
+const nameOf = (svg) => svg.match(/aria-label="([^"]+)"/)[1];
+const seeds = Array.from({ length: 5000 }, (_, i) => `user-${i}`);
+const { puma, ...withoutPuma } = face;
+
+test("adding or removing an animal only moves the seeds of that animal", () => {
+  let moved = 0;
+  for (const seed of seeds) {
+    const all = avatar(seed, { style: face });
+    if (nameOf(all) === "Puma") moved++;
+    else assert.equal(avatar(seed, { style: withoutPuma }), all);
+  }
+  assert.ok(moved > 0 && moved < seeds.length * 0.04, `${moved} seeds moved`);
+});
+
+test("the order and labels of a set do not matter", () => {
+  const relabeled = Object.fromEntries(Object.values(face).reverse().map((animal, i) => [`label${i}`, animal]));
+  for (const seed of seeds.slice(0, 500)) {
+    assert.equal(avatar(seed, { style: relabeled }), avatar(seed, { style: face }));
+  }
+});
+
+test("the color does not depend on the set", () => {
+  const background = (svg) => svg.match(/<circle [^>]*fill="([^"]+)"/)[1];
+  for (const seed of seeds.slice(0, 500)) {
+    assert.equal(background(avatar(seed, { style: { llama, puma } })), background(avatar(seed, { style: face })));
+  }
+});
+
+test("animals are shared out evenly", () => {
+  const counts = {};
+  for (let i = 0; i < 20000; i++) {
+    const name = nameOf(avatar(`user-${i}`, { style: face }));
+    counts[name] = (counts[name] ?? 0) + 1;
+  }
+  const share = 20000 / 58;
+  assert.equal(Object.keys(counts).length, 58);
+  for (const [name, count] of Object.entries(counts)) {
+    assert.ok(count > share * 0.75 && count < share * 1.25, `${name}: ${count}`);
+  }
 });
 
 test("sequential seeds reach every avatar", () => {
@@ -41,7 +83,7 @@ test("a style can be a few chosen animals", () => {
 });
 
 test("color changes the color, not the animal", () => {
-  assert.equal(avatar("user-123", { style: face, color: "red" }), draw(face["llama"], "red"));
+  assert.equal(avatar("user-123", { style: face, color: "red" }), draw(face["tatu-carreta"], "red"));
 });
 
 test("unknown colors are rejected", () => {

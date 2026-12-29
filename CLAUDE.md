@@ -9,6 +9,7 @@ Handoff from a claude.ai project chat (2026-12-28). A JS/TS avatar library to pu
 - Three styles: full, small and face. The low-poly style was removed before the first release.
 - License: MIT for code (`LICENSE`), CC BY 4.0 for artwork (`LICENSE-ARTWORK`).
 - The first version includes a React component.
+- Animal names are permanent once published: the name decides which seeds get the animal. Still open before the first release: whether to rename `armadillo` (`mulita` fits the drawing best).
 - Changes are planned with OpenSpec (`openspec/`).
 
 ## Suggested in chat, not yet confirmed
@@ -22,7 +23,7 @@ Package set up, not published: `src/index.js` (the `avatar` function, types besi
 
 Styles are imports, not strings (`avatar(seed, { style: face })`), so a bundle holds only the styles it uses. The seed picks the color unless `color` is passed.
 
-Ready to publish with `npm publish`.
+Ready to publish with `npm publish` once `armadillo` is settled.
 
 ## Assets
 `assets/<style>/<animal>.svg` is the default color; `assets/<style>/colors/<animal>.json` lists its color values in all 8 colors, in the order the SVG uses them. 58 SVGs and 58 color files per style. File names match across styles. `scripts/build.js` packs each pair into one template with palettes, and fails if they don't match.

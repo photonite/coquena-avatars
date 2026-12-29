@@ -70,7 +70,7 @@ avatar("user-123", { style: { llama, puma } }); // choose only from these
 avatar("user-123", { style: { llama }, color: "red" }); // always a red llama
 ```
 
-Adding, removing or reordering the animals in a set changes which avatar each seed gets.
+Adding an animal to a set changes only the seeds that get the new animal, about 2% with all 58. Removing one changes only the seeds that had it. The order doesn't matter.
 
 ## The name
 

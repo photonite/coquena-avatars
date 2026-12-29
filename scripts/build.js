@@ -1,5 +1,5 @@
 // Turns assets/ into dist/<style>.js (all animals) and dist/<style>/<animal>.js (one animal).
-// An animal is { svg, colors }: svg has $0; $1; ... for colours and $c; for the colour name, colors has 6 hex digits per slot.
+// An animal is { name, svg, colors }: svg has $0; $1; ... for colours and $c; for the colour name, colors has 6 hex digits per slot.
 import { mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from "node:fs";
 
 const root = new URL("../", import.meta.url);
@@ -28,7 +28,7 @@ function pack(animal, source) {
       return `$${slots.get(key)};`;
     });
   const rows = [...slots.keys()].map((key) => key.split(","));
-  return { svg: template, colors: Object.fromEntries(colors.map((c, n) => [c, rows.map((row) => row[n]).join("")])) };
+  return { name: animal, svg: template, colors: Object.fromEntries(colors.map((c, n) => [c, rows.map((row) => row[n]).join("")])) };
 }
 
 rmSync(new URL("dist", root), { recursive: true, force: true });
