@@ -1,6 +1,6 @@
 # 🦙 coquena-avatars
 
-Origami SVG avatars of 40 animals native to Argentina, in 4 styles and 8 colors. No dependencies.
+Origami SVG avatars of 40 animals native to Argentina, in 4 styles and 8 colors. No dependencies, with an optional React component.
 
 ![The 40 animals in the face style](assets/preview-face.png)
 
@@ -24,6 +24,21 @@ As an image source:
 ```js
 img.src = `data:image/svg+xml,${encodeURIComponent(avatar("user-123", { style: face }))}`;
 ```
+
+## React
+
+```jsx
+import { Avatar } from "coquena-avatars/react";
+import face from "coquena-avatars/face";
+
+<Avatar seed="user-123" animals={face} size={40} />
+```
+
+`Avatar` renders an `<img>` and works in server components. It needs React 18 or later. `size` is in pixels, 40 by default. Other `<img>` props, such as `className`, `style` and `loading`, are passed on.
+
+The image has an empty `alt`, because avatars usually sit next to a name. If the avatar stands alone, pass one: `alt="Ana"`.
+
+If your site sets a Content Security Policy, `img-src` must allow `data:`.
 
 ## Styles
 

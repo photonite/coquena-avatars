@@ -17,11 +17,11 @@ Handoff from a claude.ai project chat (2026-12-28). A JS/TS avatar library to pu
 - README credits the Coquena legend respectfully (it is living belief in the Puna of Salta and Jujuy).
 
 ## State
-Package set up, not published: `src/index.js` (the `avatar` function, types beside it), `scripts/build.js` (generates `dist/` from `assets/`), tests, README. `npm test` builds and tests. ESM only, no dependencies.
+Package set up, not published: `src/index.js` (the `avatar` function, types beside it), `src/react.js` (the optional `Avatar` React component), `scripts/build.js` (generates `dist/` from `assets/`), tests, README. `npm test` builds and tests. ESM only, no runtime dependencies.
 
 Styles are imports, not strings (`avatar(seed, { style: face })`), so a bundle holds only the styles it uses.
 
-Before publishing: ship the React component (OpenSpec change `add-react-component`), which also removes `"private": true` from package.json.
+Ready to publish with `npm publish`.
 
 ## Assets
 `assets/<style>/<animal>.svg` is the default color; `assets/<style>/papers/<animal>-<color>.svg` is each color. 360 files per style, 1,440 total. File names match across styles.
