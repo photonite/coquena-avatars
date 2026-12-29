@@ -56,6 +56,7 @@ TWEAKS = {
  'elefante-marino': dict(drop=('fold2',)),
  'chinchilla':  dict(flat=('foot','arm')),
  'vizcacha':    dict(flat=('foot','arm')),
+ 'surubi':      dict(eye=1.15),
 }
 
 def kind(t): return t[0] if t[0] in 'wk' else 'p'
@@ -128,6 +129,8 @@ def paint(flaps, paper, tw, label, radius=RADIUS):
     R = ramp(paper); bg,ring = PAPERS[paper][:2]
     flaps,_ = fit(flaps, None, radius)
     flat = lambda t: hexa(tone(t,R)[0])
+    ramps = [ramp(p) for p in PAPERS]
+    role = lambda t: [hexa(tone(t,r)[0]) for r in ramps]     # its colour in every paper
     dark = hexa(shade(R[6],-.05)); out = []; under = Polygon()
     for fl in flaps:
         S = unary_union([pg(p).buffer(.06,join_style=2) for p,_ in fl['facets']])
@@ -149,7 +152,7 @@ def paint(flaps, paper, tw, label, radius=RADIUS):
         for i,(t,g) in enumerate(P):
             g = g.simplify(1.2)
             if i<len(P)-1: g = g.buffer(.5,join_style=2).intersection(S)
-            out.append((flat(t),path_d(g)))
+            out.append((role(t),flat(t),path_d(g)))
         if fl['details']:
             eye = fl['name'] in ('head','eyes','face','upper'); inner = fl['name'] in ('ear','ears','farear')
             dets = [(t,pg(p)) for p,t in fl['details']]
@@ -159,14 +162,14 @@ def paint(flaps, paper, tw, label, radius=RADIUS):
                 elif eye and t=='k' and g.area<110: g = grow(g,tw.get('eye',1.4))
                 elif eye and kind(t)=='w' and g.area<130 and any(q=='k' and g.contains(h.centroid) for q,h in dets): g = grow(g,1.4)
                 elif g.area<90: g = grow(g,1.18)
-                out.append((flat(t),path_d(g.intersection(S))))
+                out.append((role(t),flat(t),path_d(g.intersection(S))))
         under = unary_union([under,S])
-    body, last = '', None                           # merge consecutive same-colour paths
+    body, last = '', None                           # merge neighbours that match in every paper
     for o in out:
         if isinstance(o,str): body += o; last=None; continue
-        c,d = o
+        same,c,d = o
         if not d: continue
-        if c==last: body = body[:-3]+d+'"/>'
-        else: body += f'<path fill="{c}" d="{d}"/>'; last=c
+        if same==last: body = body[:-3]+d+'"/>'
+        else: body += f'<path fill="{c}" d="{d}"/>'; last=same
     return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="{label}">'
             f'<circle cx="100" cy="100" r="96.5" fill="{bg}" stroke="{ring}" stroke-width="5"/>{body}</svg>\n')

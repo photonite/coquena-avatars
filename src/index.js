@@ -5,9 +5,13 @@ function hash(text) {
   return (h ^ (h >>> 15)) >>> 0;
 }
 
-export function avatar(seed, { style }) {
+export function avatar(seed, { style, color }) {
   const h = hash(String(seed));
   const animals = Object.values(style);
-  const colors = Object.values(animals[h % animals.length]);
-  return colors[Math.floor(h / animals.length) % colors.length];
+  const { svg, colors } = animals[h % animals.length];
+  const names = Object.keys(colors);
+  color ??= names[Math.floor(h / animals.length) % names.length];
+  if (!names.includes(color)) throw new TypeError(`Unknown color "${color}". Use one of: ${names.join(", ")}.`);
+  // The template has $c; for the color name and $0; $1; ... for its values (see scripts/build.js).
+  return svg.replace(/\$(\w+);/g, (_, slot) => (slot === "c" ? color : `#${colors[color].slice(slot * 6, slot * 6 + 6)}`));
 }

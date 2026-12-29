@@ -1,8 +1,8 @@
 # 🦙 coquena-avatars
 
-Origami SVG avatars of 40 animals native to Argentina, in 4 styles and 8 colors. No dependencies, with an optional React component.
+Origami SVG avatars of 58 animals of Argentina, in 3 styles and 8 colors. No dependencies, with an optional React component.
 
-![The 40 animals in the face style](assets/preview-face.png)
+![The 58 animals in the face style](assets/preview-face.png)
 
 ## Use
 
@@ -19,6 +19,14 @@ element.innerHTML = avatar("user-123", { style: face });
 
 `avatar` returns an SVG string. The same seed always gives the same animal and color, in every style. The SVG has no fixed size, so set the size on its container.
 
+To choose the color yourself, pass `color`. The animal stays the same:
+
+```js
+avatar("user-123", { style: face, color: "red" });
+```
+
+Colors: `red`, `green`, `purple`, `orange`, `cyan`, `gray`, `yellow`, `blue`. Any other value throws an error.
+
 As an image source:
 
 ```js
@@ -34,7 +42,7 @@ import face from "coquena-avatars/face";
 <Avatar seed="user-123" animals={face} size={40} />
 ```
 
-`Avatar` renders an `<img>` and works in server components. It needs React 18 or later. `size` is in pixels, 40 by default. Other `<img>` props, such as `className`, `style` and `loading`, are passed on.
+`Avatar` renders an `<img>` and works in server components. It needs React 18 or later. `size` is in pixels, 40 by default. `color` is optional, as in `avatar`. Other `<img>` props, such as `className`, `style` and `loading`, are passed on.
 
 The image has an empty `alt`, because avatars usually sit next to a name. If the avatar stands alone, pass one: `alt="Ana"`.
 
@@ -46,12 +54,11 @@ Each style is a separate import, so you only bundle the ones you use.
 
 | Import | Style | Best for | Size, gzipped |
 |---|---|---|---|
-| `coquena-avatars/face` | faces (8 animals keep the whole body) | 20-28px | about 40 kB |
-| `coquena-avatars/small` | simplified origami | up to 48px | about 55 kB |
-| `coquena-avatars/full` | full origami | above 48px | about 300 kB |
-| `coquena-avatars/lowpoly` | low poly | large sizes | about 475 kB |
+| `coquena-avatars/face` | faces (13 animals keep the whole body) | 20-28px | about 40 kB |
+| `coquena-avatars/small` | simplified origami | up to 48px | about 50 kB |
+| `coquena-avatars/full` | full origami | above 48px | about 180 kB |
 
-`full` and `lowpoly` are over 4 MB before compression. Use them on the server, or import only the animals you need.
+To make a bundle smaller, import only the animals you need.
 
 ## Single animals
 
@@ -59,11 +66,9 @@ Each style is a separate import, so you only bundle the ones you use.
 import llama from "coquena-avatars/face/llama";
 import puma from "coquena-avatars/face/puma";
 
-llama.red; // one SVG string
 avatar("user-123", { style: { llama, puma } }); // choose only from these
+avatar("user-123", { style: { llama }, color: "red" }); // always a red llama
 ```
-
-Colors: `red`, `green`, `purple`, `orange`, `cyan`, `gray`, `yellow`, `blue`.
 
 Adding, removing or reordering the animals in a set changes which avatar each seed gets.
 

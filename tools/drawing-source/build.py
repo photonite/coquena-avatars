@@ -1,39 +1,51 @@
 """Rebuild every avatar:  pip install shapely && python3 build.py
 
-  ../svg/<animal>.svg                   default paper (40 files)
-  ../svg/papers/<animal>-<paper>.svg    every animal in every paper (320 files)
+  ../svg/<animal>.svg                   default paper (58 files)
+  ../svg/colors/<animal>.json           its colour values in every paper, in the order the SVG uses them
   ../svg-small/...                      same names, simplified for about 16-48 px
   ../svg-face/...                       same names, faces (front-on where it reads)
   ../preview.html, ../preview-small.html, ../preview-face.html
 """
+import re
 from pathlib import Path
+from urllib.parse import quote
 from engine import render, PAPERS
 from small import render_small
 from faces import render_face
-import animals_a, animals_b, animals_c, animals_d
+import animals_a, animals_b, animals_c, animals_d, animals_e, animals_f
 
-ANIMALS = {**animals_a.A, **animals_b.A, **animals_c.A, **animals_d.A}
+ANIMALS = {**animals_a.A, **animals_b.A, **animals_c.A, **animals_d.A, **animals_e.A, **animals_f.A}
 LABELS = {'yaguarete':'Yaguareté','gato-montes':'Gato montés','zorro-gris':'Zorro gris','aguara-guazu':'Aguará guazú',
  'vicuna':'Vicuña','pudu':'Pudú','coati':'Coatí','caraya':'Carayá','pinguino':'Pingüino','lobo-marino':'Lobo marino',
  'pecari':'Pecarí','oso-hormiguero':'Oso hormiguero','condor':'Cóndor','nandu':'Ñandú','tucan':'Tucán','yacare':'Yacaré',
  'ballena-franca':'Ballena franca','maca-tobiano':'Macá tobiano','elefante-marino':'Elefante marino',
- 'ciervo-de-los-pantanos':'Ciervo de los pantanos'}
+ 'ciervo-de-los-pantanos':'Ciervo de los pantanos','loro-barranquero':'Loro barranquero',
+ 'lobito-de-rio':'Lobito de río','tonina-overa':'Tonina overa',
+ 'chaja':'Chajá','lagarto-overo':'Lagarto overo','gaviota-cocinera':'Gaviota cocinera','nacurutu':'Ñacurutú',
+ 'tatu-carreta':'Tatú carreta','venado-de-las-pampas':'Venado de las pampas','surubi':'Surubí'}
 
 def avatar(name, paper=None, draw=render):
     default, opts, src = ANIMALS[name]
     return draw(name, paper or default, src, label=LABELS.get(name, name.capitalize()), **opts)
 
+def colors(name, draw):
+    """The drawing's colour values in every paper, as JSON. The shapes must not depend on the paper."""
+    svgs = {p: avatar(name, p, draw).replace(f'{name}-{p}-', '') for p in PAPERS}
+    assert len({re.sub('#[0-9a-f]{6}', '', s) for s in svgs.values()}) == 1, f'{name}: shapes differ between papers'
+    return '{\n' + ',\n'.join(f'"{p}": "{" ".join(re.findall("#[0-9a-f]{6}", s))}"' for p, s in svgs.items()) + '\n}\n'
+
 if __name__ == '__main__':
     out = Path(__file__).resolve().parent.parent
     for d, draw in (('svg',render),('svg-small',render_small),('svg-face',render_face)):
-        (out/d/'papers').mkdir(parents=True, exist_ok=True)
+        (out/d/'colors').mkdir(parents=True, exist_ok=True)
         for k in ANIMALS:
             (out/f'{d}/{k}.svg').write_text(avatar(k, draw=draw))
-            for p in PAPERS: (out/f'{d}/papers/{k}-{p}.svg').write_text(avatar(k, p, draw))
+            (out/f'{d}/colors/{k}.json').write_text(colors(k, draw))
     P = list(PAPERS); img = lambda f: f'<img src="svg/{f}.svg" alt="">'
     big = ''.join(f'<figure>{img(k)}<figcaption>{k}</figcaption></figure>' for k in ANIMALS)
-    small = ''.join(img(f'papers/{k}-{P[(i+1)%8]}') for i,k in enumerate(ANIMALS))
-    papers = ''.join(img(f'papers/{k}-{p}') for k in ('zorro-gris','tucan') for p in P)
+    paint = lambda k, p, draw=render: f'<img src="data:image/svg+xml,{quote(avatar(k, p, draw))}" alt="">'
+    small = ''.join(paint(k, P[(i+1)%8]) for i,k in enumerate(ANIMALS))
+    papers = ''.join(paint(k, p) for k in ('zorro-gris','tucan') for p in P)
     (out/'preview.html').write_text(f'''<!doctype html><meta charset="utf-8"><title>Origami avatars</title>
 <style>body{{margin:0;background:#fffdf4;font:14px Helvetica,Arial,sans-serif;color:#262420}}
 .g{{display:grid;grid-template-columns:repeat(8,1fr);gap:18px 12px;padding:24px}}
@@ -45,7 +57,7 @@ figure{{margin:0;text-align:center}}figure img{{width:100%;display:block}}figcap
     pic = lambda f, d: f'<img src="{d}/{f}.svg" alt="">'
     big = ''.join(f'<figure>{pic(k,"svg-small")}<figcaption>{k}</figcaption></figure>' for k in ANIMALS)
     row = lambda z, d, bg: (f'<div class="r {bg}" style="--z:{z}px"><b>{z}px<br>{"small" if "-" in d else "full"}</b><div>'
-                            + ''.join(pic(f'papers/{k}-{P[(i+1)%8]}',d) for i,k in enumerate(ANIMALS)) + '</div></div>')
+                            + ''.join(paint(k, P[(i+1)%8], render_small if '-' in d else render) for i,k in enumerate(ANIMALS)) + '</div></div>')
     rows = ''.join(row(z,d,'y') for z in (20,28,40) for d in ('svg-small','svg')) + row(28,'svg-small','k')
     (out/'preview-small.html').write_text(f'''<!doctype html><meta charset="utf-8"><title>Origami avatars, small sizes</title>
 <style>body{{margin:0;background:#fffdf4;font:14px Helvetica,Arial,sans-serif;color:#262420}}

@@ -1,14 +1,13 @@
 {
   "name": "coquena-avatars",
   "version": "0.1.0",
-  "description": "Origami SVG avatars of animals native to Argentina, for JavaScript and TypeScript.",
+  "description": "Origami SVG avatars of animals of Argentina, for JavaScript and TypeScript.",
   "keywords": [
     "avatar",
     "avatars",
     "svg",
     "origami",
     "animals",
-    "low-poly",
     "argentina",
     "typescript",
     "javascript",

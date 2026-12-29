@@ -12,7 +12,12 @@ const svg = (html) => decodeURIComponent(html.match(/ src="data:image\/svg\+xml,
 
 test("shows the avatar that avatar() returns", () => {
   assert.equal(svg(render()), avatar("user-123", { style: face }));
-  assert.ok(Object.values(llama).includes(svg(render({ animals: { llama } }))));
+  assert.match(svg(render({ animals: { llama } })), /aria-label="Llama"/);
+});
+
+test("color is optional", () => {
+  assert.equal(svg(render({ color: "red" })), avatar("user-123", { style: face, color: "red" }));
+  assert.doesNotMatch(render({ color: "red" }), / color=/);
 });
 
 test("size is square, 40 by default", () => {

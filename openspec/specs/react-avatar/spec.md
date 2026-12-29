@@ -63,3 +63,14 @@ The package SHALL work without React for people who don't import the component.
 #### Scenario: No React installed
 - **WHEN** the package is installed in a project without React and only the core function and a style are imported
 - **THEN** installation adds no React package and the import works
+
+### Requirement: Optional color
+The component SHALL accept an optional color and show the same avatar that the core function returns for that seed, set of animals and color.
+
+#### Scenario: Color given
+- **WHEN** the component is rendered with seed `user-123`, the face style and color `red`
+- **THEN** the image content is exactly the SVG that the core function returns for the same seed, style and color
+
+#### Scenario: No color
+- **WHEN** the component is rendered without a color
+- **THEN** the seed chooses the color, as in the core function
