@@ -1,0 +1,11 @@
+{
+"red": "#fcdcdc #e2c5c5 #e5484d #bc3432 #fbf8ee #e6e0d1 #faf6ea #e9e3d5 #faf6ea #e9e3d5 #650004 #f27e80 #e5484d #ec6668 #e85659 #ca3b3b #262420 #fffdf4 #faf6ea #ece7d9 #fffdf4 #ece7d9 #262420 #962221 #821818 #962221 #821818",
+"orange": "#fde5cc #e3cdb7 #f39236 #cd7220 #fbf8ee #e6e0d1 #faf6ea #e9e3d5 #faf6ea #e9e3d5 #703000 #f9af6d #f39236 #f7a155 #f59945 #da7c28 #262420 #fffdf4 #faf6ea #ece7d9 #fffdf4 #ece7d9 #262420 #a4560a #8e4800 #a4560a #8e4800",
+"yellow": "#fdf2c4 #e3d8b0 #f6c636 #d3a017 #fbf8ee #e6e0d1 #faf6ea #e9e3d5 #faf6ea #e9e3d5 #744f00 #fcdc6d #f6c636 #f9d156 #f7cb46 #dead22 #262420 #fffdf4 #faf6ea #ece7d9 #fffdf4 #ece7d9 #262420 #a87c00 #916a00 #a87c00 #916a00",
+"green": "#e0f2da #c9d8c3 #6cbf63 #44943e #fbf8ee #e6e0d1 #faf6ea #e9e3d5 #faf6ea #e9e3d5 #0a4a08 #9ad691 #6cbf63 #84cb7b #77c46e #51a24a #262420 #fffdf4 #faf6ea #ece7d9 #fffdf4 #ece7d9 #262420 #2d7329 #23621f #2d7329 #23621f",
+"cyan": "#d8f1fa #c2d7df #3fb3e0 #228ab7 #fbf8ee #e6e0d1 #faf6ea #e9e3d5 #faf6ea #e9e3d5 #004363 #75ceee #3fb3e0 #5dc1e7 #4db9e3 #2c98c5 #262420 #fffdf4 #faf6ea #ece7d9 #fffdf4 #ece7d9 #262420 #0c6b92 #005b7e #0c6b92 #005b7e",
+"blue": "#dfeafb #c8d1e0 #6a9fe3 #4174c1 #fbf8ee #e6e0d1 #faf6ea #e9e3d5 #faf6ea #e9e3d5 #0f336a #96bded #6a9fe3 #81afe9 #74a6e5 #4f82cc #262420 #fffdf4 #faf6ea #ece7d9 #fffdf4 #ece7d9 #262420 #2d589b #234a86 #2d589b #234a86",
+"purple": "#ebe4f9 #d3ccde #9a7fdc #7054b7 #fbf8ee #e6e0d1 #faf6ea #e9e3d5 #faf6ea #e9e3d5 #351c64 #bca8e9 #9a7fdc #ab95e3 #a289df #7e62c3 #262420 #fffdf4 #faf6ea #ece7d9 #fffdf4 #ece7d9 #262420 #563c92 #49327f #563c92 #49327f",
+"gray": "#eceef1 #d4d5d7 #8f969f #626972 #fbf8ee #e6e0d1 #faf6ea #e9e3d5 #faf6ea #e9e3d5 #292e34 #bbc0c7 #8f969f #a6acb3 #999fa8 #717881 #262420 #fffdf4 #faf6ea #ece7d9 #fffdf4 #ece7d9 #262420 #494f57 #3e434a #494f57 #3e434a",
+"original": "#d3eaf1 #bad1d8 #6e7883 #515a63 #fbf8ee #e6e0d1 #faf6ea #e9e3d5 #faf6ea #e9e3d5 #20262c #878f99 #6e7883 #7b848e #747d88 #5b646e #262420 #fffdf4 #faf6ea #ece7d9 #fffdf4 #ece7d9 #262420 #3d444c #333941 #3d444c #333941"
+}

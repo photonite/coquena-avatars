@@ -1,6 +1,6 @@
 # coquena-avatars
 
-Handoff from a claude.ai project chat (2026-12-28). A JS/TS avatar library to publish on npm: origami SVG avatars of 58 animals of Argentina.
+Handoff from a claude.ai project chat (2026-12-28). A JS/TS avatar library to publish on npm: origami SVG avatars of 86 animals of Argentina.
 
 ## Decided by the owner
 - Package and repo name: `coquena-avatars` (unregistered on npm when checked 2026-12-28; not reserved until published).
@@ -13,7 +13,7 @@ Handoff from a claude.ai project chat (2026-12-28). A JS/TS avatar library to pu
 - Changes are planned with OpenSpec (`openspec/`).
 
 ## Suggested in chat, not yet confirmed
-- GitHub description: "🦙 Origami SVG avatars of 58 animals of Argentina, in 3 styles and 8 colors. Named after Coquena, guardian of the animals in Andean folklore."
+- GitHub description: "🦙 Origami SVG avatars of 86 animals of Argentina, in 3 styles and 8 colors. Named after Coquena, guardian of the animals in Andean folklore."
 - npm description: "Origami SVG avatars of animals of Argentina, for JavaScript and TypeScript."
 - Topics/keywords: avatar, avatars, svg, origami, animals, argentina, typescript, javascript, avatar-generator (add `react` with the React component).
 - README credits the Coquena legend respectfully (it is living belief in the Puna of Salta and Jujuy).
@@ -29,13 +29,13 @@ Ready to publish with `npm publish`.
 `site/` is the public page (https://photonite.github.io/coquena-avatars/), plain HTML and JavaScript in Spanish and English. `npm run site` builds it into `site/dist/`; serve that folder to try it. `.github/workflows/site.yml` runs the tests and publishes from `main`. A new animal needs its two names in `site/text.js`, or the tests fail.
 
 ## Assets
-`assets/<style>/<animal>.svg` is the default color; `assets/<style>/colors/<animal>.json` lists its color values in all 9 colors, in the order the SVG uses them. 58 SVGs and 58 color files per style. File names match across styles. `scripts/build.js` packs each pair into one template with palettes, and fails if they don't match.
+`assets/<style>/<animal>.svg` is the default color; `assets/<style>/colors/<animal>.json` lists its color values in all 9 colors, in the order the SVG uses them. 86 SVGs and 86 color files per style. File names match across styles. `scripts/build.js` packs each pair into one template with palettes, and fails if they don't match.
 
 | Folder | Style | Use |
 |---|---|---|
 | svg | full origami | above about 48px |
 | svg-small | simplified origami | up to about 48px |
-| svg-face | faces (13 animals keep the whole body) | clearest at 20-28px |
+| svg-face | faces (18 animals keep the whole body) | clearest at 20-28px |
 
 Colors: red, green, purple, orange, cyan, gray, yellow, blue, and `original` (natural colors, set per animal in `tools/drawing-source/original.py`; the seed never picks it).
 

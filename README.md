@@ -1,10 +1,10 @@
 # 🦙 coquena-avatars
 
-Origami SVG avatars of 58 animals of Argentina, in 3 styles and 8 colors, plus their natural colors. No dependencies, with an optional React component.
+Origami SVG avatars of 86 animals of Argentina, in 3 styles and 8 colors, plus their natural colors. No dependencies, with an optional React component.
 
 **[Try them with your name](https://photonite.github.io/coquena-avatars/)**
 
-![The 58 animals in the face style](assets/preview-face.png)
+![The 86 animals in the face style](assets/preview-face.png)
 
 ## Use
 
@@ -29,7 +29,7 @@ avatar("user-123", { style: face, color: "red" });
 
 Colors: `red`, `green`, `purple`, `orange`, `cyan`, `gray`, `yellow`, `blue`, and `original`, which shows the animal in its natural colors. Any other value throws an error. The seed only picks among the first 8, so you get `original` only by asking for it.
 
-![The 58 animals in their natural colors](assets/preview-original.png)
+![The 86 animals in their natural colors](assets/preview-original.png)
 
 As an image source:
 
@@ -58,9 +58,9 @@ Each style is a separate import, so you only bundle the ones you use.
 
 | Import | Style | Best for | Size, gzipped |
 |---|---|---|---|
-| `coquena-avatars/face` | faces (13 animals keep the whole body) | 20-28px | about 43 kB |
-| `coquena-avatars/small` | simplified origami | up to 48px | about 57 kB |
-| `coquena-avatars/full` | full origami | above 48px | about 195 kB |
+| `coquena-avatars/face` | faces (18 animals keep the whole body) | 20-28px | about 64 kB |
+| `coquena-avatars/small` | simplified origami | up to 48px | about 87 kB |
+| `coquena-avatars/full` | full origami | above 48px | about 313 kB |
 
 To make a bundle smaller, import only the animals you need.
 
@@ -74,7 +74,7 @@ avatar("user-123", { style: { llama, puma } }); // choose only from these
 avatar("user-123", { style: { llama }, color: "red" }); // always a red llama
 ```
 
-Adding an animal to a set changes only the seeds that get the new animal, about 2% with all 58. Removing one changes only the seeds that had it. The order doesn't matter.
+Adding an animal to a set changes only the seeds that get the new animal, about 1% with all 86. Removing one changes only the seeds that had it. The order doesn't matter.
 
 ## The name
 
