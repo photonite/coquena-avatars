@@ -21,12 +21,12 @@ Handoff from a claude.ai project chat (2026-12-28). A JS/TS avatar library to pu
 ## State
 Package set up, not published: `src/index.js` (the `avatar` function, types beside it), `src/react.js` (the optional `Avatar` React component), `scripts/build.js` (generates `dist/` from `assets/`), tests, README. `npm test` builds and tests. ESM only, no runtime dependencies.
 
-Styles are imports, not strings (`avatar(seed, { style: face })`), so a bundle holds only the styles it uses. The seed picks the color unless `color` is passed.
+`variant` is an imported set of animals, not a string (`avatar(seed, { variant: face })`), so a bundle holds only what it uses. Sets: a style, a group (`face/birds`), or animals by camel-case name from a style. The README sizes are checked by `test/size.test.js`. The seed picks the color unless `color` is passed.
 
 Ready to publish with `npm publish`.
 
 ## Gallery page
-`site/` is the public page (https://photonite.github.io/coquena-avatars/), plain HTML and JavaScript in Spanish and English. `npm run site` builds it into `site/dist/`; serve that folder to try it. `.github/workflows/site.yml` runs the tests and publishes from `main`. A new animal needs its two names in `site/text.js`, or the tests fail.
+`site/` is the public page (https://photonite.github.io/coquena-avatars/), plain HTML and JavaScript in Spanish and English. `npm run site` builds it into `site/dist/`; serve that folder to try it. `.github/workflows/site.yml` runs the tests and publishes from `main`. A new animal needs its two names in `site/text.js`, a group in `assets/groups.json` and its import name in the README, or the build or tests fail.
 
 ## Assets
 `assets/<style>/<animal>.svg` is the default color; `assets/<style>/colors/<animal>.json` lists its color values in all 9 colors, in the order the SVG uses them. 86 SVGs and 86 color files per style. File names match across styles. `scripts/build.js` packs each pair into one template with palettes, and fails if they don't match.

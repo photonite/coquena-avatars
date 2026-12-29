@@ -42,8 +42,10 @@ const run = (code) => execFileSync(process.execPath, ["--input-type=module", "-e
 test("the code samples on the page work", () => {
   const page = readFileSync(new URL("../site/index.html", import.meta.url), "utf8");
   const sample = (id) => page.match(new RegExp(`<code id="${id}">([^]*?)</code>`))[1].replaceAll("&lt;", "<");
-  const expected = avatar("user-123", { style: face, color: "original" });
+  const expected = avatar("user-123", { variant: face, color: "original" });
   assert.equal(run(`${sample("js")}\nprocess.stdout.write(svg);`), expected);
+
+  assert.equal(run(`${sample("imports")}\nprocess.stdout.write(String(Object.keys(mine).length));`), "30");
 
   const jsx = sample("react").replace("\n<Avatar", "\nconst element = <Avatar");
   const { code } = transformSync(jsx, { loader: "jsx", jsx: "automatic" });

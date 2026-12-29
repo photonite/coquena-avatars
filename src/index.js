@@ -21,8 +21,12 @@ function pick(seed, animals) {
   return best;
 }
 
-export function avatar(seed, { style, color }) {
-  const { svg, colors } = pick(seed, Object.values(style));
+export function avatar(seed, { variant, color } = {}) {
+  const animals = Object.values(variant ?? {});
+  if (!animals.length || !animals.every((animal) => animal?.svg)) {
+    throw new TypeError('"variant" must be an imported set of animals, such as: import face from "coquena-avatars/face".');
+  }
+  const { svg, colors } = pick(seed, animals);
   const names = Object.keys(colors);
   if (color === undefined) {
     const papers = names.filter((name) => name !== "original"); // natural colors are only used on request

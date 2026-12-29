@@ -40,13 +40,13 @@ function paintPage() {
 
 function showAvatar() {
   const { name, color, style } = choices();
-  const svg = avatar(name, { style: sets[style], color: color || undefined });
+  const svg = avatar(name, { variant: sets[style], color: color || undefined });
   const changed = shown && shown.svg !== svg;
   const label = svg.match(/aria-label="([^"]+)"/)[1];
   shown = {
     svg,
     animal: Object.keys(animals).find((key) => animals[key][0] === label),
-    color: color || colors.find((c) => avatar(name, { style: sets[style], color: c }) === svg),
+    color: color || colors.find((c) => avatar(name, { variant: sets[style], color: c }) === svg),
   };
   paintPage();
   $("avatar").src = uri(svg);
@@ -62,7 +62,7 @@ function showAvatar() {
   $("link").hidden = true;
 }
 
-const drawOne = (animal) => avatar("", { style: { animal: sets[list.style][animal] }, color: list.color });
+const drawOne = (animal) => avatar("", { variant: { animal: sets[list.style][animal] }, color: list.color });
 
 function showAll() {
   $("grid").replaceChildren(

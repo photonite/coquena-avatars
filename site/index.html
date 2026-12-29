@@ -91,7 +91,7 @@ dialog[open],dialog[open]::backdrop{opacity:1}dialog[open]{transform:none}
 .box{display:flex;align-items:center;gap:12px;background:#38352f;border-radius:24px;padding:8px 8px 8px 22px}
 .box pre{flex:1}.box button,.bar>button{background:var(--field);color:var(--ink)}
 pre{margin:0;overflow-x:auto;font:.95rem/1.7 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
-.code [role=tabpanel] pre{background:#38352f;border-radius:24px;padding:20px 22px}
+.code>pre,.code [role=tabpanel] pre{background:#38352f;border-radius:24px;padding:20px 22px}
 .code h2{margin-top:36px}
 dl{display:grid;grid-template-columns:max-content minmax(0,62ch);gap:14px 28px;margin:20px 0 0}
 dt code{font:600 1rem/1.55 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:var(--field)}dd{margin:0}
@@ -191,11 +191,11 @@ footer{background:var(--field)}footer p{font-size:1.1rem}
       <pre tabindex="0"><code id="js">import { avatar } from "coquena-avatars";
 import face from "coquena-avatars/face";
 
-const svg = avatar("user-123", { style: face, color: "original" });</code></pre>
+const svg = avatar("user-123", { variant: face, color: "original" });</code></pre>
       <h2 data-t="params"></h2>
       <dl>
         <dt><code>seed</code></dt><dd data-t="pSeed"></dd>
-        <dt><code>style</code></dt><dd data-t="pStyle"></dd>
+        <dt><code>variant</code></dt><dd data-t="pVariant"></dd>
         <dt><code>color</code></dt><dd data-t="pColor"></dd>
       </dl>
     </div>
@@ -203,17 +203,24 @@ const svg = avatar("user-123", { style: face, color: "original" });</code></pre>
       <pre tabindex="0"><code id="react">import { Avatar } from "coquena-avatars/react";
 import face from "coquena-avatars/face";
 
-&lt;Avatar seed="user-123" animals={face} color="original" size={96} alt="Ana" /></code></pre>
+&lt;Avatar seed="user-123" variant={face} color="original" size={96} alt="Ana" /></code></pre>
       <h2 data-t="props"></h2>
       <dl>
         <dt><code>seed</code></dt><dd data-t="pSeed"></dd>
-        <dt><code>animals</code></dt><dd data-t="pStyle"></dd>
+        <dt><code>variant</code></dt><dd data-t="pVariant"></dd>
         <dt><code>color</code></dt><dd data-t="pColor"></dd>
         <dt><code>size</code></dt><dd data-t="pSize"></dd>
         <dt><code>alt</code></dt><dd data-t="pAlt"></dd>
         <dt><code>…</code></dt><dd data-t="pRest"></dd>
       </dl>
     </div>
+    <h2 data-t="pick"></h2>
+    <p data-t="pickNote"></p>
+    <pre tabindex="0"><code id="imports">import face from "coquena-avatars/face";
+import birds from "coquena-avatars/face/birds";
+import { llama, puma, gatoAndino } from "coquena-avatars/face";
+
+const mine = { ...birds, llama, puma, gatoAndino };</code></pre>
   </section>
 </div>
 <div role="tabpanel" id="animals" aria-labelledby="tab-animals" hidden>
