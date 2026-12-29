@@ -12,7 +12,7 @@ The rest (WHOLE) are not recognisable from the face and keep their body.
 from engine import parse, transform
 from small import paint, render_small, HEADSET
 
-WHOLE = ('armadillo','pichiciego','ballena-franca','orca','hornero','dorado','oso-hormiguero','zorrino',
+WHOLE = ('mulita','pichiciego','ballena-franca','orca','hornero','dorado','oso-hormiguero','zorrino',
          'picaflor','tortuga','tonina-overa','tatu-carreta','surubi')
 
 FRONT = {
@@ -506,7 +506,7 @@ def mirror(src):
     return '\n'.join(out)
 
 def render_face(key, paper, src, ground=None, flip=False, rot=0, label=None):
-    if key in FRONT: return paint(parse(mirror(FRONT[key])), paper, dict(exact=1), label or key, 86)
+    if key in FRONT: return paint(key, parse(mirror(FRONT[key])), paper, dict(exact=1), label or key, 86)
     if key in WHOLE: return render_small(key,paper,src,ground,flip,rot,label)
     fc = HEADS[key]; flaps = parse(fc.get('back','')) + [f for f in parse(src) if f['name'] in fc['keep']]
-    return paint(transform(flaps,flip=flip,rot=rot), paper, fc, label or key, 86)
+    return paint(key, transform(flaps,flip=flip,rot=rot), paper, fc, label or key, 86)

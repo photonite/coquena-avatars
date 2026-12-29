@@ -6,5 +6,6 @@
 "cyan": "#d8f1fa #c2d7df #36a5d2 #0c6b92 #fffdf4 #e6e0d1 #262420 #004363 #37a7d4 #13759e #262420 #fbf8ee #262420",
 "blue": "#dfeafb #c8d1e0 #5c90d8 #2d589b #fffdf4 #e6e0d1 #262420 #0f336a #5e92d9 #3360a7 #262420 #fbf8ee #262420",
 "purple": "#ebe4f9 #d3ccde #8c71d0 #563c92 #fffdf4 #e6e0d1 #262420 #351c64 #8e72d1 #5e439e #262420 #fbf8ee #262420",
-"gray": "#eceef1 #d4d5d7 #808790 #494f57 #fffdf4 #e6e0d1 #262420 #292e34 #828992 #50575f #262420 #fbf8ee #262420"
+"gray": "#eceef1 #d4d5d7 #808790 #494f57 #fffdf4 #e6e0d1 #262420 #292e34 #828992 #50575f #262420 #fbf8ee #262420",
+"original": "#d3eaf1 #bad1d8 #373b44 #1e2228 #fffdf4 #e6e0d1 #262420 #0a0c11 #373c45 #22262c #262420 #fbf8ee #262420"
 }

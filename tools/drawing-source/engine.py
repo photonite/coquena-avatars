@@ -18,6 +18,7 @@ import shapely
 from shapely.geometry import Polygon, MultiPolygon, LineString, GeometryCollection
 from shapely.ops import unary_union
 from shapely import affinity
+from original import BACK, COMMON, NATURAL
 
 LIGHT = (0.55, 0.835)          # direction the light travels (from upper-left)
 SHADOW = 3.2                   # default contact-shadow length
@@ -62,6 +63,27 @@ def ramp(paper):
     deep = (dk[0]*.70, dk[1]*.78, dk[2]*.78)
     return [lt, mix(lt,md,.55), md, mix(md,dk,.5), dk, mix(dk,deep,.5), deep]
 def shade(c,d): return (min(1,max(0,c[0]+d)), c[1], c[2])
+
+def natural(h):
+    """A ramp around one natural colour. Dark colours get smaller steps, so they stay dark."""
+    L,a,b = lab(h); up,down = .05+.09*L, .02+.17*L
+    lt,md,dk = (min(.96,L+up),a*.8,b*.8),(L,a,b),(L-down,a*.9,b*.9)
+    deep = (dk[0]*.70,dk[1]*.78,dk[2]*.78)
+    return [lt, mix(lt,md,.55), md, mix(md,dk,.5), dk, mix(dk,deep,.5), deep]
+
+def look(name, paper):
+    """(background, ring, body ramp, colour of a tone on a flap) of an animal on a paper."""
+    if paper != 'original':
+        R = ramp(paper); return (*PAPERS[paper][:2], R, lambda part,t,detail=False: tone(t,R))
+    back,body,parts = NATURAL[name]; parts = {**COMMON,**parts}; R = natural(body)
+    def colour(part, t, detail=False):
+        if t[0] in 'wk':
+            h = parts.get(f'{part}:{t[0]}')
+            if not h: return tone(t,R)
+            return tone(str(1+float(t[1:] or 0)*.8) if t[0]=='w' else '3',natural(h))
+        h = detail and parts.get(part+'~') or parts.get(part)
+        return tone(t, natural(h) if h else R)
+    return (*BACK[back], R, colour)
 
 def tone(t, R):
     if t == 'k': return lab(INK), .035
@@ -153,14 +175,14 @@ def fit(flaps, ground, radius=FIT):
     return flaps, ground
 
 def render(name, paper, src, ground=None, flip=False, rot=0, label=None):
-    R = ramp(paper); bg,ring = PAPERS[paper][:2]
+    bg,ring,R,colour = look(name,paper)
     if flip and ground: ground = (200-ground[0],)+tuple(ground[1:])
     flaps, ground = fit(transform(parse(src), flip=flip, rot=rot), ground)
     defs, out, under = [], [], Polygon()
     pid = f'{name}-{paper}-'
     shcol = hexa(shade(R[6],-.10))
-    def facet(poly, t, geom=None):
-        c,k = tone(t,R); i = len(defs)
+    def facet(part, poly, t, geom=None):
+        c,k = colour(part,t,geom is not None); i = len(defs)
         x1,y1,x2,y2 = grad_axis(poly)
         defs.append(f'<linearGradient id="{pid}{i}" gradientUnits="userSpaceOnUse" x1="{n(x1)}" y1="{n(y1)}" x2="{n(x2)}" y2="{n(y2)}">'
                     f'<stop stop-color="{hexa(shade(c,k))}"/><stop offset="1" stop-color="{hexa(shade(c,-k))}"/></linearGradient>')
@@ -180,10 +202,10 @@ def render(name, paper, src, ground=None, flip=False, rot=0, label=None):
                 d = path_d(cast.difference(S.buffer(-.4)).intersection(under).simplify(.08))
                 if d: out.append(f'<path fill="{shcol}" fill-opacity="{al}" d="{d}"/>')
         # underlay closes anti-aliasing seams between facets
-        avg = tone(fl['facets'][0][1],R)[0]
+        avg = colour(fl['name'],fl['facets'][0][1])[0]
         out.append(f'<path fill="{hexa(shade(avg,-.03))}" d="{path_d(S.simplify(.06))}"/>')
-        for p,t in fl['facets']: facet(p,t)
-        for p,t in fl['details']: facet(p,t,pg(p).intersection(S))
+        for p,t in fl['facets']: facet(fl['name'],p,t)
+        for p,t in fl['details']: facet(fl['name'],p,t,pg(p).intersection(S))
         # paper thickness: light hairline on edges facing the light
         if o.get('edge','1')!='0':
             for q in polys(S.simplify(.1)):

@@ -9,7 +9,7 @@ There is nowhere to see or try the avatars without installing the package. A pub
 - Add a one-page site where typing a name shows its avatar at once.
 - Let visitors choose a color, download the avatar as SVG or PNG, and copy a link that shows it.
 - Show all 58 animals, each of which opens larger.
-- Show developers how to install and use the library, with JavaScript and React code that follows the visitor's choices.
+- Show developers how to install and use the library, with working JavaScript and React examples and an explanation of each parameter.
 - Offer the page in Spanish and English, including English names for the animals.
 - Tell the Coquena legend briefly, and credit the artwork.
 - Publish the page to GitHub Pages on each push to `main`, after the tests pass. Tests also run on pull requests.

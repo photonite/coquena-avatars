@@ -4,15 +4,15 @@ import { mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from "nod
 
 const root = new URL("../", import.meta.url);
 const styles = { full: "svg", small: "svg-small", face: "svg-face" };
-const colors = ["red", "green", "purple", "orange", "cyan", "gray", "yellow", "blue"];
+const colors = ["red", "green", "purple", "orange", "cyan", "gray", "yellow", "blue", "original"];
 
 function pack(animal, source) {
   const svg = readFileSync(new URL(`${animal}.svg`, source), "utf8").trim();
   const palettes = JSON.parse(readFileSync(new URL(`colors/${animal}.json`, source), "utf8"));
   const used = svg.match(/#[0-9a-f]{6}/g);
   const values = colors.map((c) => palettes[c].split(" "));
-  const original = colors.find((c) => palettes[c] === used.join(" "));
-  if (!original || values.some((v) => v.length !== used.length)) {
+  const drawn = colors.find((c) => palettes[c] === used.join(" "));
+  if (!drawn || values.some((v) => v.length !== used.length)) {
     throw new Error(`${source.pathname}colors/${animal}.json does not match ${animal}.svg`);
   }
 
@@ -20,7 +20,7 @@ function pack(animal, source) {
   const slots = new Map();
   let i = 0;
   const template = svg
-    .replaceAll(`${animal}-${original}-`, `${animal}-$c;-`)
+    .replaceAll(`${animal}-${drawn}-`, `${animal}-$c;-`)
     .replace(/#[0-9a-f]{6}/g, () => {
       const key = values.map((v) => v[i].slice(1)).join();
       i++;

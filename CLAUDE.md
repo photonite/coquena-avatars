@@ -9,7 +9,7 @@ Handoff from a claude.ai project chat (2026-12-28). A JS/TS avatar library to pu
 - Three styles: full, small and face. The low-poly style was removed before the first release.
 - License: MIT for code (`LICENSE`), CC BY 4.0 for artwork (`LICENSE-ARTWORK`).
 - The first version includes a React component.
-- Animal names are permanent once published: the name decides which seeds get the animal. Still open before the first release: whether to rename `armadillo` (`mulita` fits the drawing best).
+- Animal names are permanent once published: the name decides which seeds get the animal. `armadillo` was renamed `mulita` before the first release.
 - Changes are planned with OpenSpec (`openspec/`).
 
 ## Suggested in chat, not yet confirmed
@@ -23,10 +23,13 @@ Package set up, not published: `src/index.js` (the `avatar` function, types besi
 
 Styles are imports, not strings (`avatar(seed, { style: face })`), so a bundle holds only the styles it uses. The seed picks the color unless `color` is passed.
 
-Ready to publish with `npm publish` once `armadillo` is settled.
+Ready to publish with `npm publish`.
+
+## Gallery page
+`site/` is the public page (https://photonite.github.io/coquena-avatars/), plain HTML and JavaScript in Spanish and English. `npm run site` builds it into `site/dist/`; serve that folder to try it. `.github/workflows/site.yml` runs the tests and publishes from `main`. A new animal needs its two names in `site/text.js`, or the tests fail.
 
 ## Assets
-`assets/<style>/<animal>.svg` is the default color; `assets/<style>/colors/<animal>.json` lists its color values in all 8 colors, in the order the SVG uses them. 58 SVGs and 58 color files per style. File names match across styles. `scripts/build.js` packs each pair into one template with palettes, and fails if they don't match.
+`assets/<style>/<animal>.svg` is the default color; `assets/<style>/colors/<animal>.json` lists its color values in all 9 colors, in the order the SVG uses them. 58 SVGs and 58 color files per style. File names match across styles. `scripts/build.js` packs each pair into one template with palettes, and fails if they don't match.
 
 | Folder | Style | Use |
 |---|---|---|
@@ -34,7 +37,7 @@ Ready to publish with `npm publish` once `armadillo` is settled.
 | svg-small | simplified origami | up to about 48px |
 | svg-face | faces (13 animals keep the whole body) | clearest at 20-28px |
 
-Colors: red, green, purple, orange, cyan, gray, yellow, blue.
+Colors: red, green, purple, orange, cyan, gray, yellow, blue, and `original` (natural colors, set per animal in `tools/drawing-source/original.py`; the seed never picks it).
 
 Watch package size. Allow importing one style or animal, and keep the bundle tree-shakeable. Some SVGs contain ids; if inlining several on a page, check they do not collide.
 

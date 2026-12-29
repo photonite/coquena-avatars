@@ -1,10 +1,10 @@
-# Spec Delta
+# gallery-page Specification
 
 ## Purpose
 
 Lets anyone find, download and share their animal avatar, and lets developers see how to use the library, without installing anything.
 
-## ADDED Requirements
+## Requirements
 
 ### Requirement: Avatar for a typed name
 The page SHALL show the avatar for the typed name as the visitor types, together with the animal's name. It SHALL be the same avatar that the library gives for that text.
@@ -18,7 +18,7 @@ The page SHALL show the avatar for the typed name as the visitor types, together
 - **THEN** the page shows an example avatar and invites the visitor to type a name
 
 ### Requirement: Choosing a color
-The page SHALL let the visitor choose one of the 8 colors or return to the color the name gives.
+The page SHALL let the visitor choose one of the 8 paper colors or the natural colors (`original`), or return to the color the name gives.
 
 #### Scenario: Color chosen
 - **WHEN** the visitor chooses red
@@ -29,11 +29,11 @@ The page SHALL let the visitor choose one of the 8 colors or return to the color
 - **THEN** the avatar returns to the color the library gives for that name
 
 ### Requirement: Choosing a style
-The page SHALL let the visitor switch between the face, small and full styles, starting with face.
+The page SHALL let the visitor switch between the face, small and full styles, starting with full.
 
 #### Scenario: Style changed
-- **WHEN** the visitor chooses the full style
-- **THEN** the same animal is shown in the same color, in the full style
+- **WHEN** the visitor chooses the face style
+- **THEN** the same animal is shown in the same color, in the face style
 
 ### Requirement: Downloading the avatar
 The page SHALL let the visitor download the shown avatar as an SVG file or as a 512 by 512 pixel PNG with a transparent background, and SHALL show the credit line beside the download.
@@ -62,22 +62,26 @@ The page SHALL give a link that opens with the same name, color and style.
 - **THEN** the page shows the link as text that the visitor can select
 
 ### Requirement: Browsing all animals
-The page SHALL show every animal in the library with its name, and SHALL open any of them larger when chosen.
+The page SHALL show every animal in the library with its name, in a tab of its own with its own color and style choices, starting with natural colors, and SHALL open any of them larger when chosen.
+
+#### Scenario: Switching tabs
+- **WHEN** the visitor chooses red for the avatar, then blue in the animals tab, and returns
+- **THEN** the list was shown in natural colors and then in blue, and the avatar is still red
 
 #### Scenario: Animal opened
 - **WHEN** the visitor chooses the ñandú
 - **THEN** a larger ñandú opens with its name, and can be closed with a button or the Escape key
 
 ### Requirement: Code for developers
-The page SHALL show the install command and working JavaScript and React code for the visitor's current name, color and style, with a way to copy it.
+The page SHALL show, in a tab of its own, the install command and a working JavaScript and React example, with a way to copy them, and SHALL explain every parameter of the function and every prop of the component.
 
-#### Scenario: Code follows the choices
-- **WHEN** the visitor has typed `Ana` and chosen red and the full style
-- **THEN** the code uses `Ana`, `red` and the full style, and running it gives the avatar shown
+#### Scenario: Example copied
+- **WHEN** a developer runs the example as shown
+- **THEN** it gives the avatar for `user-123` in the face style and its natural colors
 
-#### Scenario: Name with special characters
-- **WHEN** the name holds quotes, line breaks, or characters such as `<`
-- **THEN** the page shows them as plain text and the code is still valid
+#### Scenario: Parameters explained
+- **WHEN** the visitor opens the React example
+- **THEN** each prop is listed with what it does, whether it is required, and its valid values or default
 
 ### Requirement: Spanish and English
 The page SHALL be complete in Spanish and in English, starting in Spanish when that is the browser's preferred language and in English otherwise, and SHALL let the visitor switch.

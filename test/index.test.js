@@ -7,17 +7,17 @@ import full from "coquena-avatars/full";
 import small from "coquena-avatars/small";
 
 const styles = { full, small, face };
-const colors = ["red", "green", "purple", "orange", "cyan", "gray", "yellow", "blue"];
+const colors = ["red", "green", "purple", "orange", "cyan", "gray", "yellow", "blue", "original"];
 const draw = (animal, color) => avatar("any", { style: { animal }, color });
 
-test("every style has the same 58 animals in 8 colors", () => {
+test("every style has the same 58 animals in 9 colors", () => {
   for (const style of Object.values(styles)) {
     assert.deepEqual(Object.keys(style), Object.keys(face));
     assert.equal(Object.keys(style).length, 58);
     for (const [name, animal] of Object.entries(style)) {
       assert.equal(animal.name, name);
       const svgs = colors.map((color) => draw(animal, color));
-      assert.equal(new Set(svgs).size, 8);
+      assert.equal(new Set(svgs).size, 9);
       for (const svg of svgs) assert.match(svg, /^<svg [^$]*<\/svg>$/); // no unfilled $ slots
     }
   }
@@ -72,10 +72,11 @@ test("animals are shared out evenly", () => {
   }
 });
 
-test("sequential seeds reach every avatar", () => {
+test("sequential seeds reach every avatar in the 8 paper colors, never the original", () => {
   const seen = new Set();
   for (let i = 0; i < 5000; i++) seen.add(avatar(`user-${i}`, { style: face }));
   assert.equal(seen.size, 464);
+  for (const animal of Object.values(face)) assert.ok(!seen.has(draw(animal, "original")));
 });
 
 test("a style can be a few chosen animals", () => {
@@ -84,6 +85,7 @@ test("a style can be a few chosen animals", () => {
 
 test("color changes the color, not the animal", () => {
   assert.equal(avatar("user-123", { style: face, color: "red" }), draw(face["tatu-carreta"], "red"));
+  assert.equal(avatar("user-123", { style: face, color: "original" }), draw(face["tatu-carreta"], "original"));
 });
 
 test("unknown colors are rejected", () => {

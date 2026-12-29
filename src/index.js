@@ -24,7 +24,10 @@ function pick(seed, animals) {
 export function avatar(seed, { style, color }) {
   const { svg, colors } = pick(seed, Object.values(style));
   const names = Object.keys(colors);
-  color ??= names[hash(String(seed)) % names.length];
+  if (color === undefined) {
+    const papers = names.filter((name) => name !== "original"); // natural colors are only used on request
+    color = papers[hash(String(seed)) % papers.length];
+  }
   if (!names.includes(color)) throw new TypeError(`Unknown color "${color}". Use one of: ${names.join(", ")}.`);
   // The template has $c; for the color name and $0; $1; ... for its values (see scripts/build.js).
   return svg.replace(/\$(\w+);/g, (_, slot) => (slot === "c" ? color : `#${colors[color].slice(slot * 6, slot * 6 + 6)}`));

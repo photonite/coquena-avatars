@@ -1,6 +1,8 @@
 # 🦙 coquena-avatars
 
-Origami SVG avatars of 58 animals of Argentina, in 3 styles and 8 colors. No dependencies, with an optional React component.
+Origami SVG avatars of 58 animals of Argentina, in 3 styles and 8 colors, plus their natural colors. No dependencies, with an optional React component.
+
+**[Try them with your name](https://photonite.github.io/coquena-avatars/)**
 
 ![The 58 animals in the face style](assets/preview-face.png)
 
@@ -25,7 +27,9 @@ To choose the color yourself, pass `color`. The animal stays the same:
 avatar("user-123", { style: face, color: "red" });
 ```
 
-Colors: `red`, `green`, `purple`, `orange`, `cyan`, `gray`, `yellow`, `blue`. Any other value throws an error.
+Colors: `red`, `green`, `purple`, `orange`, `cyan`, `gray`, `yellow`, `blue`, and `original`, which shows the animal in its natural colors. Any other value throws an error. The seed only picks among the first 8, so you get `original` only by asking for it.
+
+![The 58 animals in their natural colors](assets/preview-original.png)
 
 As an image source:
 
@@ -54,9 +58,9 @@ Each style is a separate import, so you only bundle the ones you use.
 
 | Import | Style | Best for | Size, gzipped |
 |---|---|---|---|
-| `coquena-avatars/face` | faces (13 animals keep the whole body) | 20-28px | about 40 kB |
-| `coquena-avatars/small` | simplified origami | up to 48px | about 50 kB |
-| `coquena-avatars/full` | full origami | above 48px | about 180 kB |
+| `coquena-avatars/face` | faces (13 animals keep the whole body) | 20-28px | about 43 kB |
+| `coquena-avatars/small` | simplified origami | up to 48px | about 57 kB |
+| `coquena-avatars/full` | full origami | above 48px | about 195 kB |
 
 To make a bundle smaller, import only the animals you need.
 
@@ -78,7 +82,7 @@ Coquena is the guardian of the animals in Andean folklore, protector of the vicu
 
 ## Develop
 
-`npm test` builds `dist/` from `assets/` and runs the tests.
+`npm test` builds `dist/` from `assets/` and runs the tests. `npm run site` builds the [gallery page](https://photonite.github.io/coquena-avatars/) into `site/dist/`.
 
 ## License
 

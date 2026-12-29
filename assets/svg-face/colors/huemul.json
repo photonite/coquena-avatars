@@ -6,5 +6,6 @@
 "cyan": "#d8f1fa #c2d7df #268fbc #0c6b92 #1b81ac #036185 #107098 #005171 #4db9e3 #2c98c5 #faf6ea #ddd6c5 #004363 #75ceee #3fb3e0 #14769f #50bbe4 #2c98c5 #fffdf4 #e9e3d5 #262420",
 "blue": "#dfeafb #c8d1e0 #4679c5 #2d589b #3a6ab6 #264f8d #305ca1 #1d4179 #74a6e5 #4f82cc #faf6ea #ddd6c5 #0f336a #96bded #6a9fe3 #3361a8 #77a8e6 #4f82cc #fffdf4 #e9e3d5 #262420",
 "purple": "#ebe4f9 #d3ccde #7559bb #563c92 #684bac #4d3586 #5a4099 #412b73 #a289df #7e62c3 #faf6ea #ddd6c5 #351c64 #bca8e9 #9a7fdc #5f449f #a48be0 #7e62c3 #fffdf4 #e9e3d5 #262420",
-"gray": "#eceef1 #d4d5d7 #676e77 #494f57 #596068 #41474e #4d535b #363b41 #999fa8 #717881 #faf6ea #ddd6c5 #292e34 #bbc0c7 #8f969f #515760 #9ca2aa #717881 #fffdf4 #e9e3d5 #262420"
+"gray": "#eceef1 #d4d5d7 #676e77 #494f57 #596068 #41474e #4d535b #363b41 #999fa8 #717881 #faf6ea #ddd6c5 #292e34 #bbc0c7 #8f969f #515760 #9ca2aa #717881 #fffdf4 #e9e3d5 #262420",
+"original": "#dfeef8 #c6d5df #997f5c #745e41 #8a7251 #695539 #796345 #58472e #92785d #775e46 #faf6ea #ddd6c5 #322212 #a28a73 #8d7257 #5c4731 #93795f #775e46 #fffdf4 #e9e3d5 #262420"
 }

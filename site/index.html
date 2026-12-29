@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="en" data-color="original">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>Which animal are you? · coquena-avatars</title>
+<meta name="description" content="Origami avatars of animals of Argentina. Type your name and find yours. Avatares de origami de animales de la Argentina: escribí tu nombre y encontrá el tuyo.">
+<link rel="icon" href="data:,">
+<style>
+:root{color-scheme:light;--quiet:rgb(38 36 32/.08);--ink:#262420;--paper:#fffdf4;--field:#82d6f2;--mid:#3fb3e0;--soft:cubic-bezier(.3,1.3,.5,1);--lift:0 1px 2px rgb(38 36 32/.08),0 8px 24px rgb(38 36 32/.1)}
+[data-color=red]{--field:#f58b8e;--mid:#e5484d}
+[data-color=orange]{--field:#fbb77a;--mid:#f39236}
+[data-color=yellow]{--field:#fde27a;--mid:#f6c636}
+[data-color=green]{--field:#a6dc9e;--mid:#6cbf63}
+[data-color=cyan]{--field:#82d6f2;--mid:#3fb3e0}
+[data-color=blue]{--field:#a3c6f0;--mid:#6a9fe3}
+[data-color=purple]{--field:#c6b4ec;--mid:#9a7fdc}
+[data-color=gray]{--field:#c8ccd2;--mid:#8f969f}
+[data-color=original]{--field:#e6d0a6;--mid:#b98d5e}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.55 ui-rounded,"SF Pro Rounded",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+header,main section,footer{--edge:0px;--side:32px;padding:clamp(24px,4.5vw,60px) calc(max(var(--side),(100vw - 1180px)/2) - var(--edge))}
+.hello,.code,footer{--edge:12px;margin:var(--edge);border-radius:clamp(28px,4vw,44px)}
+h1,h2{line-height:1.08;letter-spacing:-.02em;font-weight:800;margin:0;text-wrap:balance}
+h1{font-size:clamp(2.2rem,5.5vw,4rem)}h2{font-size:clamp(1.7rem,3.5vw,2.5rem)}
+p{margin:.6em 0;max-width:62ch}a{color:inherit;text-underline-offset:.2em;border-radius:6px}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+button{font:inherit;font-weight:600;line-height:1.2;color:inherit;min-height:46px;padding:10px 20px;border:0;border-radius:99px;background:var(--paper);cursor:pointer;transition:transform .25s var(--soft),box-shadow .25s,background-color .2s,color .2s}
+button:hover{transform:translateY(-2px);box-shadow:var(--lift)}button:active{transform:scale(.97);box-shadow:none}
+.main{background:var(--ink);color:var(--paper)}
+input[type=text]{font:inherit;color:inherit;width:100%;background:var(--paper);border:0;border-radius:20px;padding:14px 20px;transition:box-shadow .25s}
+input[type=text]:hover{box-shadow:var(--lift)}
+fieldset{border:0;margin:0;padding:0}legend,.label{font-weight:700;padding:0;margin-bottom:8px;display:block}
+.row{display:flex;flex-wrap:wrap;gap:8px}.row .row{flex-wrap:nowrap;width:100%}
+.pill,.swatch{position:relative;display:inline-flex;align-items:center;justify-content:center;font-weight:600;line-height:1.2;transition:transform .25s var(--soft),background-color .25s,color .25s,box-shadow .25s}
+.pill{min-height:44px;padding:8px 18px;border-radius:99px;background:var(--quiet)}
+.pill input,.swatch input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
+.pill:has(:checked){background:var(--ink);color:var(--paper)}
+.swatch{flex:0 1 44px;aspect-ratio:1;border-radius:50%;background:var(--mid);box-shadow:inset 0 0 0 3px var(--paper)}
+.swatch:hover{transform:scale(1.1)}
+.swatch:has(:checked){transform:scale(1.08);box-shadow:inset 0 0 0 3px var(--paper),0 0 0 3px var(--ink)}
+.swatch span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.pill:has(:focus-visible),.swatch:has(:focus-visible){outline:3px solid var(--ink);outline-offset:4px}
+
+/* Switches and tabs: equal parts with a thumb that slides to the chosen one. */
+.slide{--n:3;--i:0;position:relative;display:inline-grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));padding:4px;border-radius:99px;background:var(--quiet);max-width:100%}
+.slide.two{--n:2}
+.slide::before{content:"";position:absolute;top:4px;bottom:4px;left:4px;width:calc((100% - 8px)/var(--n));border-radius:99px;background:var(--ink);transform:translateX(calc(var(--i)*100%));transition:transform .4s var(--soft)}
+.slide:has(>:nth-child(2)[aria-selected=true]),.slide:has(>:nth-child(2) :checked){--i:1}
+.slide:has(>:nth-child(3)[aria-selected=true]),.slide:has(>:nth-child(3) :checked){--i:2}
+.slide .pill,.slide button{background:none;box-shadow:none;transform:none;position:relative;min-height:40px;padding:8px 16px}
+
+[aria-selected=true]{color:var(--paper)}
+[role=tabpanel]{transition:opacity .35s,transform .45s var(--soft)}
+@starting-style{[role=tabpanel]{opacity:0;transform:translateY(12px)}}
+
+/* The page wears the avatar's color, with one fold across the first panel. */
+.hello{--quiet:rgb(255 253 244/.45);background:linear-gradient(118deg,transparent 62%,rgb(38 36 32/.06) 62%),var(--field)}
+.hello,footer{transition:background-color .6s ease}
+nav{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center}
+header{padding-block:20px 8px}
+nav strong{font-size:1.15rem}nav a:first-of-type{margin-left:auto}
+.hero{display:grid;grid-template:"ask figure" auto "choose figure" 1fr/minmax(0,1fr) minmax(0,1.05fr);gap:24px clamp(24px,5vw,80px)}
+.ask{grid-area:ask}.ask p{font-size:1.15rem}#name{font-size:1.5rem;font-weight:600}
+figure{grid-area:figure;margin:0;text-align:center;align-self:center}
+#avatar{width:min(100%,500px);aspect-ratio:1;display:block;margin:auto;border-radius:50%;box-shadow:0 24px 60px -12px rgb(38 36 32/.28)}
+figcaption{font-size:clamp(1.4rem,3vw,2rem);font-weight:800;line-height:1.15;margin-top:22px}
+.choose{grid-area:choose;display:grid;gap:20px;align-content:start}
+.take{margin-top:clamp(24px,4vw,44px);padding:clamp(16px,2.5vw,26px);border-radius:28px;background:rgb(255 253 244/.45);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:12px 40px;align-items:center}
+.take p{margin:.5em 0 0}#link{margin-top:12px}
+
+#animals .choose{display:flex;flex-wrap:wrap;gap:20px 56px;margin-top:24px}#animals fieldset:first-child{flex:0 1 408px}
+#grid{list-style:none;margin:28px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(130px,28%),1fr));gap:12px}
+#grid button{display:flex;flex-direction:column;align-items:center;width:100%;height:100%;overflow-wrap:anywhere;background:none;border-radius:24px;padding:12px 6px 14px;font-size:.95rem;font-weight:500;line-height:1.25}
+#grid button:hover{background:#fff}
+#grid img{display:block;width:100%;max-width:112px;height:auto;margin:0 auto 10px;transition:transform .4s var(--soft)}
+#grid button:hover img{transform:scale(1.08) rotate(-4deg)}
+
+dialog{border:0;border-radius:36px;background:var(--paper);color:inherit;padding:28px;width:min(520px,calc(100vw - 32px));text-align:center;box-shadow:0 30px 90px rgb(38 36 32/.4)}
+dialog img{width:min(100%,60vh);aspect-ratio:1}dialog h2{margin:12px 0 18px}
+dialog,dialog::backdrop{opacity:0;transition:opacity .25s,transform .4s var(--soft),overlay .4s allow-discrete,display .4s allow-discrete}
+dialog{transform:translateY(16px) scale(.94)}dialog::backdrop{background:rgb(38 36 32/.5)}
+dialog[open],dialog[open]::backdrop{opacity:1}dialog[open]{transform:none}
+@starting-style{dialog[open],dialog[open]::backdrop{opacity:0}dialog[open]{transform:translateY(16px) scale(.94)}}
+
+.code{background:var(--ink);color:var(--paper)}.code :focus-visible{outline-color:var(--field)}
+.bar{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;margin:24px 0 12px}
+.code .slide{background:#3d3a34}.code .slide::before{background:var(--paper)}
+.code [aria-selected=true]{color:var(--ink)}
+.box{display:flex;align-items:center;gap:12px;background:#38352f;border-radius:24px;padding:8px 8px 8px 22px}
+.box pre{flex:1}.box button,.bar>button{background:var(--field);color:var(--ink)}
+pre{margin:0;overflow-x:auto;font:.95rem/1.7 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.code [role=tabpanel] pre{background:#38352f;border-radius:24px;padding:20px 22px}
+.code h2{margin-top:36px}
+dl{display:grid;grid-template-columns:max-content minmax(0,62ch);gap:14px 28px;margin:20px 0 0}
+dt code{font:600 1rem/1.55 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:var(--field)}dd{margin:0}
+footer{background:var(--field)}footer p{font-size:1.1rem}
+
+#status{position:fixed;z-index:2;left:50%;bottom:24px;width:max-content;max-width:calc(100vw - 32px);margin:0;padding:12px 22px;border-radius:24px;background:var(--ink);color:var(--paper);box-shadow:0 0 0 2px var(--paper),var(--lift);font-weight:600;transform:translateX(-50%);transition:opacity .25s,transform .4s var(--soft)}
+#status:empty{opacity:0;transform:translate(-50%,24px);pointer-events:none}
+@media(max-width:760px){dl{grid-template-columns:minmax(0,1fr);gap:2px}dd{margin-bottom:14px}header,main section,footer{--side:26px}.hello,.code,footer{--edge:8px}header [role=tablist]{order:1;width:100%}header [role=tab]{padding:8px 0;font-size:.92rem}.take button{flex:1 1 auto;padding:10px 14px}.hero{grid-template:"ask" "figure" "choose"/minmax(0,1fr)}#avatar{width:min(100%,320px)}}
+@media(prefers-reduced-motion:reduce){*,::before,::backdrop{transition:none!important}button:hover,#grid button:hover img,.swatch:hover{transform:none}}
+</style>
+</head>
+<body>
+<header>
+  <nav>
+    <strong>coquena-avatars</strong>
+    <div class="slide" role="tablist" data-label="views">
+      <button role="tab" id="tab-you" aria-controls="you" aria-selected="true" data-t="you"></button>
+      <button role="tab" id="tab-animals" aria-controls="animals" aria-selected="false" tabindex="-1" data-t="animals"></button>
+      <button role="tab" id="tab-use" aria-controls="use" aria-selected="false" tabindex="-1" data-t="use"></button>
+    </div>
+    <a href="https://github.com/photonite/coquena-avatars">GitHub</a>
+    <a href="https://www.npmjs.com/package/coquena-avatars">npm</a>
+    <fieldset class="slide two" data-label="language">
+      <label class="pill"><input type="radio" name="lang" value="es"><span lang="es">Español</span></label><label class="pill"><input type="radio" name="lang" value="en"><span lang="en">English</span></label>
+    </fieldset>
+  </nav>
+</header>
+<main>
+<div role="tabpanel" id="you" aria-labelledby="tab-you">
+<section class="hello">
+  <div class="hero">
+    <div class="ask">
+      <h1 data-t="title"></h1>
+      <p data-t="intro"></p>
+      <label class="label" for="name" data-t="name"></label>
+      <input type="text" id="name" autocomplete="off" spellcheck="false" maxlength="200">
+      <p id="example" data-t="example"></p>
+    </div>
+    <figure>
+      <img id="avatar" alt="">
+      <figcaption id="animal" aria-live="polite"></figcaption>
+    </figure>
+    <div class="choose" id="choose">
+      <fieldset>
+        <legend data-t="color"></legend>
+        <div class="row">
+          <label class="pill"><input type="radio" name="color" value=""><span data-t="auto"></span></label>
+          <label class="pill"><input type="radio" name="color" value="original"><span data-t="original"></span></label>
+          <div class="row">
+            <label class="swatch" data-color="red"><input type="radio" name="color" value="red"><span data-t="red"></span></label>
+            <label class="swatch" data-color="orange"><input type="radio" name="color" value="orange"><span data-t="orange"></span></label>
+            <label class="swatch" data-color="yellow"><input type="radio" name="color" value="yellow"><span data-t="yellow"></span></label>
+            <label class="swatch" data-color="green"><input type="radio" name="color" value="green"><span data-t="green"></span></label>
+            <label class="swatch" data-color="cyan"><input type="radio" name="color" value="cyan"><span data-t="cyan"></span></label>
+            <label class="swatch" data-color="blue"><input type="radio" name="color" value="blue"><span data-t="blue"></span></label>
+            <label class="swatch" data-color="purple"><input type="radio" name="color" value="purple"><span data-t="purple"></span></label>
+            <label class="swatch" data-color="gray"><input type="radio" name="color" value="gray"><span data-t="gray"></span></label>
+          </div>
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend data-t="style"></legend>
+        <div class="slide"><label class="pill"><input type="radio" name="style" value="face"><span data-t="face"></span></label><label class="pill"><input type="radio" name="style" value="small"><span data-t="small"></span></label><label class="pill"><input type="radio" name="style" value="full"><span data-t="full"></span></label></div>
+      </fieldset>
+    </div>
+  </div>
+  <div class="take">
+    <div>
+      <div class="row">
+        <button class="main" id="png" data-t="png"></button>
+        <button id="svg" data-t="svg"></button>
+        <button id="share" data-t="share"></button>
+      </div>
+      <p data-t="shareNote"></p>
+      <input type="text" id="link" readonly hidden data-label="share">
+    </div>
+    <div>
+      <p data-t="credit"></p>
+      <p><a href="https://github.com/photonite/coquena-avatars">coquena-avatars</a> <span data-t="by"></span> Alaa Saleh, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+    </div>
+  </div>
+</section>
+</div>
+<div role="tabpanel" id="use" aria-labelledby="tab-use" hidden>
+  <section class="code">
+    <h1 data-t="code"></h1>
+    <p data-t="codeNote"></p>
+    <div class="box"><pre tabindex="0"><code id="install">npm install coquena-avatars</code></pre><button data-copy="install" data-t="copy"></button></div>
+    <div class="bar">
+      <div class="slide two" role="tablist" data-label="code">
+        <button role="tab" id="tab-js" aria-controls="panel-js" aria-selected="true">JavaScript</button>
+        <button role="tab" id="tab-react" aria-controls="panel-react" aria-selected="false" tabindex="-1">React</button>
+      </div>
+      <button id="copyCode" data-t="copy"></button>
+    </div>
+    <div role="tabpanel" id="panel-js" aria-labelledby="tab-js">
+      <pre tabindex="0"><code id="js">import { avatar } from "coquena-avatars";
+import face from "coquena-avatars/face";
+
+const svg = avatar("user-123", { style: face, color: "original" });</code></pre>
+      <h2 data-t="params"></h2>
+      <dl>
+        <dt><code>seed</code></dt><dd data-t="pSeed"></dd>
+        <dt><code>style</code></dt><dd data-t="pStyle"></dd>
+        <dt><code>color</code></dt><dd data-t="pColor"></dd>
+      </dl>
+    </div>
+    <div role="tabpanel" id="panel-react" aria-labelledby="tab-react" hidden>
+      <pre tabindex="0"><code id="react">import { Avatar } from "coquena-avatars/react";
+import face from "coquena-avatars/face";
+
+&lt;Avatar seed="user-123" animals={face} color="original" size={96} alt="Ana" /></code></pre>
+      <h2 data-t="props"></h2>
+      <dl>
+        <dt><code>seed</code></dt><dd data-t="pSeed"></dd>
+        <dt><code>animals</code></dt><dd data-t="pStyle"></dd>
+        <dt><code>color</code></dt><dd data-t="pColor"></dd>
+        <dt><code>size</code></dt><dd data-t="pSize"></dd>
+        <dt><code>alt</code></dt><dd data-t="pAlt"></dd>
+        <dt><code>…</code></dt><dd data-t="pRest"></dd>
+      </dl>
+    </div>
+  </section>
+</div>
+<div role="tabpanel" id="animals" aria-labelledby="tab-animals" hidden>
+  <section>
+    <h1 data-t="all"></h1>
+    <p id="allNote" data-t="allNote"></p>
+    <ul id="grid"></ul>
+  </section>
+</div>
+</main>
+<footer>
+  <h2 data-t="who"></h2>
+  <p data-t="coquena"></p>
+  <p data-t="license"></p>
+</footer>
+<dialog id="dialog" aria-labelledby="largeName">
+  <img id="large" alt="">
+  <h2 id="largeName"></h2>
+  <form method="dialog"><button data-t="close"></button></form>
+</dialog>
+<p id="status" role="status"></p>
+<noscript>This page needs JavaScript. Esta página necesita JavaScript.</noscript>
+<script type="module" src="main.js"></script>
+</body>
+</html>

@@ -1,7 +1,7 @@
 """Rebuild every avatar:  pip install shapely && python3 build.py
 
   ../svg/<animal>.svg                   default paper (58 files)
-  ../svg/colors/<animal>.json           its colour values in every paper, in the order the SVG uses them
+  ../svg/colors/<animal>.json           its colour values in every paper and in its natural colours, in the order the SVG uses them
   ../svg-small/...                      same names, simplified for about 16-48 px
   ../svg-face/...                       same names, faces (front-on where it reads)
   ../preview.html, ../preview-small.html, ../preview-face.html
@@ -30,7 +30,7 @@ def avatar(name, paper=None, draw=render):
 
 def colors(name, draw):
     """The drawing's colour values in every paper, as JSON. The shapes must not depend on the paper."""
-    svgs = {p: avatar(name, p, draw).replace(f'{name}-{p}-', '') for p in PAPERS}
+    svgs = {p: avatar(name, p, draw).replace(f'{name}-{p}-', '') for p in (*PAPERS,'original')}
     assert len({re.sub('#[0-9a-f]{6}', '', s) for s in svgs.values()}) == 1, f'{name}: shapes differ between papers'
     return '{\n' + ',\n'.join(f'"{p}": "{" ".join(re.findall("#[0-9a-f]{6}", s))}"' for p, s in svgs.items()) + '\n}\n'
 

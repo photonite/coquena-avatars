@@ -8,7 +8,7 @@ import shapely, shapely.ops
 from shapely.geometry import Polygon
 from shapely.ops import unary_union
 from shapely import affinity
-from engine import parse, transform, fit, polys, pg, path_d, tone, ramp, hexa, shade, LIGHT, PAPERS
+from engine import parse, transform, fit, polys, pg, path_d, look, hexa, shade, LIGHT, PAPERS
 
 RADIUS   = 91      # fills the badge a little more than the large version
 MIN_FLAP = 45      # flaps smaller than this disappear
@@ -122,15 +122,15 @@ def render_small(key, paper, src, ground=None, flip=False, rot=0, label=None):
         if f['name'] in tw.get('nodet',()): f['details'] = []
         if f['name'] in tw.get('marks',{}): f['details'] = parse('@x\n'+tw['marks'][f['name']])[0]['details']
     enlarge(flaps, tw.get('head',HEAD))
-    return paint(transform(flaps,flip=flip,rot=rot), paper, tw, label or key)
+    return paint(key, transform(flaps,flip=flip,rot=rot), paper, tw, label or key)
 
-def paint(flaps, paper, tw, label, radius=RADIUS):
+def paint(key, flaps, paper, tw, label, radius=RADIUS):
     """Flat-colour drawing of a flap stack, scaled to the badge."""
-    R = ramp(paper); bg,ring = PAPERS[paper][:2]
+    bg,ring,R,colour = look(key,paper)
     flaps,_ = fit(flaps, None, radius)
-    flat = lambda t: hexa(tone(t,R)[0])
-    ramps = [ramp(p) for p in PAPERS]
-    role = lambda t: [hexa(tone(t,r)[0]) for r in ramps]     # its colour in every paper
+    flat = lambda *a: hexa(colour(*a)[0])
+    looks = [look(key,p)[3] for p in (*PAPERS,'original')]
+    role = lambda *a: [hexa(c(*a)[0]) for c in looks]        # its colour in every paper
     dark = hexa(shade(R[6],-.05)); out = []; under = Polygon()
     for fl in flaps:
         S = unary_union([pg(p).buffer(.06,join_style=2) for p,_ in fl['facets']])
@@ -152,7 +152,7 @@ def paint(flaps, paper, tw, label, radius=RADIUS):
         for i,(t,g) in enumerate(P):
             g = g.simplify(1.2)
             if i<len(P)-1: g = g.buffer(.5,join_style=2).intersection(S)
-            out.append((role(t),flat(t),path_d(g)))
+            out.append((role(fl['name'],t),flat(fl['name'],t),path_d(g)))
         if fl['details']:
             eye = fl['name'] in ('head','eyes','face','upper'); inner = fl['name'] in ('ear','ears','farear')
             dets = [(t,pg(p)) for p,t in fl['details']]
@@ -162,7 +162,7 @@ def paint(flaps, paper, tw, label, radius=RADIUS):
                 elif eye and t=='k' and g.area<110: g = grow(g,tw.get('eye',1.4))
                 elif eye and kind(t)=='w' and g.area<130 and any(q=='k' and g.contains(h.centroid) for q,h in dets): g = grow(g,1.4)
                 elif g.area<90: g = grow(g,1.18)
-                out.append((role(t),flat(t),path_d(g.intersection(S))))
+                out.append((role(fl['name'],t,True),flat(fl['name'],t,True),path_d(g.intersection(S))))
         under = unary_union([under,S])
     body, last = '', None                           # merge neighbours that match in every paper
     for o in out:

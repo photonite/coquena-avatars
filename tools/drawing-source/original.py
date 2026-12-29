@@ -1,0 +1,78 @@
+"""The "original" paper: each animal in its natural colours.
+
+NATURAL[animal] = (background, body colour, {part: colour})
+  part      a flap's name in any of the three styles; other flaps use the body colour
+  part~     the flap's details (stripes, spots)
+  part:w    the flap's white facets        part:k   its ink-dark facets
+A colour is the middle of a ramp: tones work as they do in the eight papers.
+"""
+BACK = {  #  bg        ring
+ 'steppe': ('#f6e9d0','#dccfb7'),
+ 'grass':  ('#e6efcf','#cdd6b7'),
+ 'forest': ('#d6e8d6','#bdcfbd'),
+ 'water':  ('#d3eaf1','#bad1d8'),
+ 'sky':    ('#dfeef8','#c6d5df'),
+}
+COMMON = {'branch':'#8a6a4c', 'perch':'#8a6a4c', 'antler':'#bfa27a', 'antlers':'#bfa27a', 'farantler':'#a58a66',
+          'horn':'#7d6650', 'horns':'#7d6650', 'farhorn':'#6b5746'}
+
+NATURAL = {
+ 'puma':         ('steppe','#c8935a',{}),
+ 'yaguarete':    ('forest','#e3a040',{}),
+ 'gato-montes':  ('grass','#b59566',{}),
+ 'zorro-gris':   ('steppe','#98928b',{'head':'#a9927a','ear':'#b9814f','ears':'#b9814f','farear':'#a06f45','leg':'#b9814f','farleg':'#a06f45'}),
+ 'aguara-guazu': ('grass','#d26a2e',{'mane':'#3d3330','farlegs':'#3d3330'}),
+ 'guanaco':      ('steppe','#c4854a',{'head':'#8b8580','ear':'#8b8580','ears':'#8b8580','farear':'#77716c'}),
+ 'vicuna':       ('sky','#d0935a',{}),
+ 'llama':        ('steppe','#b98d68',{'blanket':'#cc3f3a','blanket:w':'#cc3f3a','blanket~':'#f0b83c'}),
+ 'huemul':       ('sky','#8d7257',{}),
+ 'pudu':         ('forest','#92552f',{}),
+ 'tapir':        ('forest','#71635b',{}),
+ 'carpincho':    ('water','#a9713f',{}),
+ 'vizcacha':     ('steppe','#8f8b86',{}),
+ 'mara':         ('steppe','#a08c76',{}),
+ 'chinchilla':   ('sky','#959ca8',{'ear':'#c99a98','ears':'#c99a98','farear':'#b58886'}),
+ 'mulita':       ('grass','#8f7a64',{}),
+ 'coati':        ('forest','#a8683a',{}),
+ 'caraya':       ('forest','#3a3535',{}),
+ 'pinguino':     ('water','#3d424b',{}),
+ 'lobo-marino':  ('water','#91603d',{}),
+ 'lechuza':      ('sky','#d29b50',{'beak':'#d9bf98','feet':'#b99f7c'}),
+ 'escuerzo':     ('grass','#79a548',{'mouth':'#c8655a'}),
+ 'pecari':       ('forest','#6d635b',{'snout':'#a58677'}),
+ 'oso-hormiguero':('grass','#83776c',{}),
+ 'condor':       ('sky','#3b3b42',{'head':'#bd7a70','crest':'#a65f58','beak':'#e2cfa8','feet':'#8f8a86'}),
+ 'nandu':        ('grass','#8f8376',{'leg':'#a89a82','farleg':'#8f8370','beak':'#a08a6c'}),
+ 'hornero':      ('sky','#b9713c',{'nest':'#a98a68','wall':'#a98a68','door':'#5b4635','legs':'#7d6a5c'}),
+ 'tucan':        ('forest','#343238',{'bill':'#f28c22','lower':'#e8741c','feet':'#6f7f94'}),
+ 'yacare':       ('water','#75804e',{'mouth':'#d68f82'}),
+ 'flamenco':     ('water','#f58a9a',{}),
+ 'ballena-franca':('water','#4b535e',{'callos':'#d5cab8'}),
+ 'orca':         ('water','#31353e',{}),
+ 'cardenal':     ('grass','#8b929c',{'crest':'#dc332c','head':'#dc332c','chest':'#dc332c','beak':'#d8c2a8','feet':'#5c5a5e'}),
+ 'tero':         ('grass','#a08f80',{'chest':'#37353a','crest':'#37353a','bill':'#dc5a5e','leg':'#cf5a5e','farleg':'#b54c50'}),
+ 'pichiciego':   ('steppe','#eda79f',{'claws':'#e6cfb6','farclaws':'#d2bba2'}),
+ 'ciervo-de-los-pantanos':('water','#c4622c',{}),
+ 'maca-tobiano': ('sky','#474b55',{'crest':'#c4562c','waterback':'#5aa9cc','waterfront':'#5aa9cc','bill':'#5a5f68'}),
+ 'zorrino':      ('steppe','#363236',{}),
+ 'dorado':       ('water','#e9aa22',{'tail':'#e2682a','fins':'#e2682a','pectoral':'#e2682a'}),
+ 'elefante-marino':('water','#917d6d',{'mouth':'#c46a68'}),
+ 'alpaca':       ('steppe','#d09c66',{}),
+ 'taruca':       ('sky','#988066',{}),
+ 'carancho':     ('steppe','#5f4434',{'head':'#3f3331','face':'#ee7d2c','beak':'#aebccb','feet':'#e9b63c'}),
+ 'loro-barranquero':('sky','#7d8b4c',{'body:w':'#ecc53c','wing':'#4b7fae','tail':'#5f7f8a','bill':'#4c4846','lower':'#4c4846','feet':'#c9a58e'}),
+ 'picaflor':     ('forest','#2ca56e',{'wing':'#6d7180','farwing':'#5c6070','bill:k':'#dc4238'}),
+ 'tortuga':      ('grass','#a9945f',{'shell':'#94733a','rim':'#c2a055'}),
+ 'lobito-de-rio':('water','#865c3d',{}),
+ 'tonina-overa': ('water','#343840',{}),
+ 'quirquincho':  ('steppe','#b58a66',{'belly':'#d9a890','fringe':'#d8c0a0'}),
+ 'corzuela':     ('forest','#b0673a',{}),
+ 'chaja':        ('water','#7f868f',{'leg':'#d9807a','farleg':'#c06c66'}),
+ 'lagarto-overo':('grass','#50564f',{'mouth':'#c67a84'}),
+ 'comadreja':    ('forest','#8a878a',{'tail':'#c79a90','tail:w':'#e3b5ab'}),
+ 'gaviota-cocinera':('water','#41464f',{'bill':'#f3c22c','leg':'#d9c268','farleg':'#bfa955'}),
+ 'nacurutu':     ('forest','#9b7650',{'eyes:w':'#f4bb26','beak':'#4a443f','feet':'#c7a680'}),
+ 'tatu-carreta': ('forest','#7b6b5b',{'rim':'#d2bf9e','claws':'#d8c8aa'}),
+ 'venado-de-las-pampas':('grass','#cd9155',{}),
+ 'surubi':       ('water','#8d959b',{}),
+}
