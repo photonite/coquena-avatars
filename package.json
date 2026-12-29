@@ -1,0 +1,46 @@
+{
+  "name": "coquena-avatars",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Origami SVG avatars of animals native to Argentina, for JavaScript and TypeScript.",
+  "keywords": [
+    "avatar",
+    "avatars",
+    "svg",
+    "origami",
+    "animals",
+    "low-poly",
+    "argentina",
+    "typescript",
+    "javascript",
+    "avatar-generator"
+  ],
+  "license": "MIT AND CC-BY-4.0",
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": "./src/index.js",
+    "./*": "./dist/*.js"
+  },
+  "files": [
+    "src",
+    "dist",
+    "LICENSE-ARTWORK"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "node scripts/build.js",
+    "test": "npm run build && node --test",
+    "prepack": "npm run build"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/photonite/coquena-avatars.git"
+  },
+  "homepage": "https://github.com/photonite/coquena-avatars#readme",
+  "bugs": {
+    "url": "https://github.com/photonite/coquena-avatars/issues"
+  }
+}
