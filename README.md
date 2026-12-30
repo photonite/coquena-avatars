@@ -137,17 +137,17 @@ What the library adds to your app, minified and gzipped, including the 0.6 kB of
 | 5 animals | 8.7 kB | 14 kB | 33 kB |
 | 10 animals | 13 kB | 19 kB | 49 kB |
 | 20 animals | 23 kB | 33 kB | 95 kB |
-| 17 others | 25 kB | 29 kB | 85 kB |
-| 34 birds | 22 kB | 42 kB | 129 kB |
-| 56 mammals | 60 kB | 83 kB | 246 kB |
-| 107 animals | 104 kB | 150 kB | 459 kB |
+| 17 others | 27 kB | 33 kB | 88 kB |
+| 34 birds | 22 kB | 42 kB | 130 kB |
+| 56 mammals | 61 kB | 85 kB | 249 kB |
+| 107 animals | 107 kB | 155 kB | 466 kB |
 
 The rows for 1 to 20 animals use a mix; yours will vary a little with the animals you pick. The tests check these sizes on every change.
 
 | | face | small | full |
 |---|---|---|---|
 | Time to make one avatar, from all 107 | about 19 µs | about 21 µs | about 36 µs |
-| Average SVG, before compression | 2.1 kB | 3.0 kB | 17 kB |
+| Average SVG, before compression | 2.2 kB | 3.1 kB | 17 kB |
 
 Times are from Node.js 26 on an Apple M2 Pro. In long lists, prefer `face` or `small`: their SVGs are much lighter.
 

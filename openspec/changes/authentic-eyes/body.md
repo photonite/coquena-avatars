@@ -38,7 +38,7 @@ Each whole animal was compared with photos of its species in natural colors. The
 | `pecho-colorado` | Brown body | Nearly black body in natural color, with a slightly lighter head so the eye shows |
 | `loro-barranquero` | Short tail, blue wing | Long tail; olive wing in natural color |
 | `escuerzo` | Plain green, long horns | Dark blotches, shorter horns; brown blotches in natural color |
-| `lagarto-overo` | Short raised tail; dark all over | Long banded tail; pale body with black bands in natural color |
+| `lagarto-overo` | Short raised tail; dark all over | Dark, warm black; head, neck, body and tail are one sheet, the back one nearly straight line from the crown down to the tail tip; head two thirds of the shoulder-to-hip length, pale lip, dark stripe behind the eye, barred jowl; pale cross-rows that step back at the ridge fold and taper down the flank; long ringed tail; belly close to the ground, short thick legs out to the sides, bent at the elbow and knee, three folded fingers |
 | `boa-curiyu` | Faint blotches | Dark blotches in natural color |
 | `yarara-grande` | Plain bands like the boa's | Dark blotches with pale edges |
 | `aguara-guazu` | Pointed fox ears, dark grey mask-like muzzle, spikes on the crown; short straight legs, dark all the way up | Large wide ears, pale inside; broad cheeks, dark muzzle with a black nose, white around the mouth. Walks with a front paw lifted and its head low, towards the viewer; black mane from the crown to the back, full pale tail, long legs dark only below. A darker ruff behind the white chin and a light blue background in natural color keep the outline clear |
