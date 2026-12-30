@@ -1,11 +1,11 @@
 {
-"red": "#fcdcdc #e2c5c5 #ed696b #d33f41 #650004 #ee6b6d #c13635 #ed696b #262420 #f0eadc #cfc7b4",
-"orange": "#fde5cc #e3cdb7 #f7a358 #e2832d #703000 #f7a45a #d17523 #f7a358 #262420 #f0eadc #cfc7b4",
-"yellow": "#fdf2c4 #e3d8b0 #f9d359 #e6b529 #744f00 #fad45b #d7a41b #f9d359 #262420 #f0eadc #cfc7b4",
-"green": "#e0f2da #c9d8c3 #87cc7e #5aac52 #0a4a08 #89cd80 #489842 #87cc7e #262420 #f0eadc #cfc7b4",
-"cyan": "#d8f1fa #c2d7df #60c3e8 #32a1ce #004363 #62c4e9 #268fbc #60c3e8 #262420 #f0eadc #cfc7b4",
-"blue": "#dfeafb #c8d1e0 #84b1e9 #588cd4 #0f336a #86b2ea #4679c5 #84b1e9 #262420 #f0eadc #cfc7b4",
-"purple": "#ebe4f9 #d3ccde #ad97e4 #876ccc #351c64 #af99e4 #7559bb #ad97e4 #262420 #f0eadc #cfc7b4",
-"gray": "#eceef1 #d4d5d7 #a8aeb6 #7b828b #292e34 #aab0b7 #676e77 #a8aeb6 #262420 #f0eadc #cfc7b4",
+"red": "#fcdcdc #e2c5c5 #ed696b #d33f41 #650004 #ee6b6d #c13635 #fffdf4 #262420 #f0eadc #cfc7b4",
+"orange": "#fde5cc #e3cdb7 #f7a358 #e2832d #703000 #f7a45a #d17523 #fffdf4 #262420 #f0eadc #cfc7b4",
+"yellow": "#fdf2c4 #e3d8b0 #f9d359 #e6b529 #744f00 #fad45b #d7a41b #fffdf4 #262420 #f0eadc #cfc7b4",
+"green": "#e0f2da #c9d8c3 #87cc7e #5aac52 #0a4a08 #89cd80 #489842 #fffdf4 #262420 #f0eadc #cfc7b4",
+"cyan": "#d8f1fa #c2d7df #60c3e8 #32a1ce #004363 #62c4e9 #268fbc #fffdf4 #262420 #f0eadc #cfc7b4",
+"blue": "#dfeafb #c8d1e0 #84b1e9 #588cd4 #0f336a #86b2ea #4679c5 #fffdf4 #262420 #f0eadc #cfc7b4",
+"purple": "#ebe4f9 #d3ccde #ad97e4 #876ccc #351c64 #af99e4 #7559bb #fffdf4 #262420 #f0eadc #cfc7b4",
+"gray": "#eceef1 #d4d5d7 #a8aeb6 #7b828b #292e34 #aab0b7 #676e77 #fffdf4 #262420 #f0eadc #cfc7b4",
 "original": "#d6e8d6 #bdcfbd #4a8d96 #28727b #002b31 #4c6db0 #284888 #fdb554 #262420 #f0eadc #cfc7b4"
 }

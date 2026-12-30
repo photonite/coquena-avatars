@@ -133,21 +133,21 @@ What the library adds to your app, minified and gzipped, including the 0.6 kB of
 
 | Animals | face | small | full |
 |---|---|---|---|
-| 1 animal | 1.9 kB | 2.0 kB | 5.4 kB |
-| 5 animals | 4.7 kB | 6.6 kB | 20 kB |
-| 10 animals | 8.5 kB | 11 kB | 35 kB |
-| 20 animals | 15 kB | 20 kB | 65 kB |
-| 11 others | 13 kB | 15 kB | 56 kB |
-| 27 birds | 17 kB | 28 kB | 91 kB |
-| 48 mammals | 36 kB | 47 kB | 165 kB |
-| 86 animals | 64 kB | 87 kB | 310 kB |
+| 1 animal | 2.3 kB | 3.1 kB | 6.8 kB |
+| 5 animals | 8.6 kB | 13 kB | 33 kB |
+| 10 animals | 12 kB | 18 kB | 48 kB |
+| 20 animals | 20 kB | 28 kB | 89 kB |
+| 11 others | 13 kB | 15 kB | 58 kB |
+| 27 birds | 18 kB | 31 kB | 104 kB |
+| 48 mammals | 46 kB | 61 kB | 199 kB |
+| 86 animals | 75 kB | 104 kB | 360 kB |
 
 The rows for 1 to 20 animals use a mix; yours will vary a little with the animals you pick. The tests check these sizes on every change.
 
 | | face | small | full |
 |---|---|---|---|
 | Time to make one avatar, from all 86 | about 14 µs | about 15 µs | about 27 µs |
-| Average SVG, before compression | 1.6 kB | 2.1 kB | 15 kB |
+| Average SVG, before compression | 1.9 kB | 2.6 kB | 17 kB |
 
 Times are from Node.js 26 on an Apple M2 Pro. In long lists, prefer `face` or `small`: their SVGs are much lighter.
 

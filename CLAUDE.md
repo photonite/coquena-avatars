@@ -1,9 +1,9 @@
 # coquena-avatars
 
-Handoff from a claude.ai project chat (2026-12-28). A JS/TS avatar library to publish on npm: origami SVG avatars of 86 animals of Argentina.
+Handoff from a claude.ai project chat (2026-12-28). A JS/TS avatar library on npm: origami SVG avatars of 86 animals of Argentina.
 
 ## Decided by the owner
-- Package and repo name: `coquena-avatars` (unregistered on npm when checked 2026-12-28; not reserved until published).
+- Package and repo name: `coquena-avatars`, on npm since 0.1.0 (2026-12-29).
 - GitHub: https://github.com/photonite/coquena-avatars
 - The set is "animals of Argentina", not "native to": the alpaca and llama are domestic Andean animals.
 - Three styles: full, small and face. The low-poly style was removed before the first release.
@@ -19,11 +19,9 @@ Handoff from a claude.ai project chat (2026-12-28). A JS/TS avatar library to pu
 - README credits the Coquena legend respectfully (it is living belief in the Puna of Salta and Jujuy).
 
 ## State
-Package set up, not published: `src/index.js` (the `avatar` function, types beside it), `src/react.js` (the optional `Avatar` React component), `scripts/build.js` (generates `dist/` from `assets/`), tests, README. `npm test` builds and tests. ESM only, no runtime dependencies.
+0.1.0 is on npm. 0.2.0 redraws the animals to match their real species (eyes, ears, bills, crests, markings, natural colors) and is ready to publish with `npm publish`. `src/index.js` (the `avatar` function, types beside it), `src/react.js` (the optional `Avatar` React component), `scripts/build.js` (generates `dist/` from `assets/`), tests, README. `npm test` builds and tests. ESM only, no runtime dependencies.
 
 `variant` is an imported set of animals, not a string (`avatar(seed, { variant: face })`), so a bundle holds only what it uses. Sets: a style, a group (`face/birds`), or animals by camel-case name from a style. The README sizes are checked by `test/size.test.js`. The seed picks the color unless `color` is passed.
-
-Ready to publish with `npm publish`.
 
 ## Gallery page
 `site/` is the public page (https://photonite.github.io/coquena-avatars/), plain HTML and JavaScript in Spanish and English. `npm run site` builds it into `site/dist/`; serve that folder to try it. `.github/workflows/site.yml` runs the tests and publishes from `main`. A new animal needs its two names in `site/text.js`, a group in `assets/groups.json` and its import name in the README, or the build or tests fail.
@@ -42,4 +40,6 @@ Colors: red, green, purple, orange, cyan, gray, yellow, blue, and `original` (na
 Watch package size. Allow importing one style or animal, and keep the bundle tree-shakeable. Some SVGs contain ids; if inlining several on a page, check they do not collide.
 
 ## Drawing source
-`tools/drawing-source/` holds the Python generator (needs shapely). `build.py` writes svg, svg-small and svg-face to its parent folder, in the same format as `assets/`. Needs a recent shapely (2.2 works, an older one failed).
+`tools/drawing-source/` holds the Python generator (needs shapely). `build.py` writes svg, svg-small and svg-face to its parent folder, in the same format as `assets/`. Needs a recent shapely (2.2 works, 2.0.6 fails).
+
+Eyes follow the real species, checked against photos (notes in the `authentic-eyes` change: `eyes.md`, and `body.md` for ears, bills, markings and colors): no frown unless the animal really has one. `small.py` enlarges small ink eyes by 1.4, so check the small and face styles after editing one.

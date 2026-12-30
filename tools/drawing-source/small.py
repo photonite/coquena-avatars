@@ -19,29 +19,31 @@ CASTERS  = {'head','front','wing','flip'}          # only these flaps cast it
 ONE_TONE = 330     # flaps smaller than this are a single plane
 ISLAND   = 190     # planes smaller than this melt into their neighbour
 HEAD     = 1.16    # heads are enlarged by this much, pivoting at the neck
-HEADSET  = {'head','ear','ears','farear','face','muzzle','mouth','jaw','bill','beak','crest','horn','horns','farhorn',
+HEADSET  = {'head','ear','ears','farear','face','muzzle','mouth','jaw','brow','bill','beak','crest','horn','horns','farhorn',
             'antler','farantler','antlers','tuft','eyes','eye','tusk','tooth','trunk','upper','lower','teethU','teethL'}
 
 # Hand trims for busy animals.
 #   drop: flaps to leave out   nodet: flaps that lose their details
-#   flat: single-plane flaps   head/eye: own scale   marks: replacement details
+#   thin: flaps kept thin   flat: single-plane flaps   head/eye: own scale   marks: replacement details
 TWEAKS = {
- 'yaguarete': dict(nodet=('ears',), eye=1, marks={
-    'tail':'~ 168,48 192,48 192,72 168,68 : 6\n',
-    'rear':'~ 122,72 139,68 131,85 : 6\n~ 145,80 159,88 146,97 : 6\n~ 120,94 136,92 127,109 : 6\n~ 143,106 157,108 147,122 : 6\n~ 148,132 163,132 153,146 : 6\n',
-    'front':'~ 90,70 107,74 95,90 : 6\n~ 92,98 104,102 92,114 : 6\n~ 72,116 89,119 77,135 : 6\n',
-    'head':'~ 48,84 70,84 59,97 : k\n~ 37,75 49,80 47,86 39,84 : k\n~ 81,75 69,80 71,86 79,84 : k\n~ 42,58 54,56 48,70 : 6\n~ 76,58 64,56 70,70 : 6\n'}),
- 'gato-montes': dict(eye=1.15, marks={
-    'haunches':'~ 56,138 86,146 58,155 : 6\n~ 144,138 114,146 142,155 : 6\n',
-    'tail':'~ 150,86 166,68 180,92 154,102 : 6\n~ 150,122 174,128 171,146 144,140 : 6\n'}),
- 'puma':        dict(eye=1),
- 'llama':       dict(nodet=('blanket',), marks={'blanket':'~ 92,94 118,101 145,94 147,107 121,114 94,108 : 4.6\n'}, drop=('farear',)),
+ 'yaguarete': dict(exact=True, head=1.12, thin=('eyes',), drop=('whiskers',)),
+ 'puma':        dict(exact=True, head=1.12, thin=('eyes',), drop=('whiskers','jaw')),
+ 'gato-montes': dict(exact=True, drop=('whiskers',)),
+ 'aguara-guazu': dict(head=1.08),
+ 'carpincho':   dict(head=1, eye=1.2, drop=('crown','backfold')),
+ 'aguila-harpia': dict(eye=1.1, drop=('claws',)),
+ 'llama':       dict(exact=True),
+ 'mara':        dict(exact=True),
+ 'yaguarundi':  dict(exact=True, drop=('whiskers',)),
+ 'nacurutu':    dict(exact=True, eye=1),
+ 'guanaco':     dict(exact=True),
+ 'vicuna':      dict(exact=True),
  'pecari':      dict(drop=('bristle','farear')),
- 'condor':      dict(drop=('feet',), nodet=('tail',)),
+ 'condor':      dict(head=1.2, nodet=('tail','panel','panelR')),
  'nandu':       dict(flat=('plumes',)),
  'yacare':      dict(drop=('tailscutes','teethU','farlegs'), flat=('front','hind')),
  'ballena-franca': dict(nodet=('baleen',), drop=('farfin',)),
- 'escuerzo':    dict(nodet=('head',)),
+ 'escuerzo':    dict(marks={'head':'~ 100,66 84,60 88,80 100,92 : 4.4\n~ 100,66 116,60 112,80 100,92 : 5.4\n'}),
  'dorado':      dict(nodet=('body',), drop=('teeth',)),
  'zorrino':     dict(flat=('tail','rear','front','farfront','farhind')),
  'tero':        dict(flat=('chest',)),
@@ -54,9 +56,14 @@ TWEAKS = {
  'pudu':        dict(drop=('farhorn',)),
  'hornero':     dict(flat=('branch',)),
  'elefante-marino': dict(drop=('fold2',)),
- 'chinchilla':  dict(flat=('foot','arm')),
+ 'chinchilla':  dict(exact=True, drop=('whiskers',)),
+ 'chinchillon': dict(drop=('whiskers',)),
+ 'gato-andino': dict(exact=True, head=1.08, drop=('whiskers',)),
+ 'aguara-pope': dict(drop=('whiskers',)),
  'vizcacha':    dict(flat=('foot','arm')),
  'surubi':      dict(eye=1.15),
+ 'delfin-franciscana': dict(keep=('eye',)),
+ 'tonina-overa':dict(keep=('eye',)),
 }
 
 def kind(t): return t[0] if t[0] in 'wk' else 'p'
@@ -136,7 +143,7 @@ def paint(key, flaps, paper, tw, label, radius=RADIUS):
         S = unary_union([pg(p).buffer(.06,join_style=2) for p,_ in fl['facets']])
         if S.area < MIN_FLAP and fl['name'] not in tw.get('keep',()): continue
         half = shapely.maximum_inscribed_circle(max(polys(S),key=lambda g:g.area)).length
-        b = max(0,(MIN_HALF-half)*.75)
+        b = 0 if fl['name'] in tw.get('thin',()) else max(0,(MIN_HALF-half)*.75)
         P = exact(fl['facets']) if tw.get('exact') else planes(fl['facets'], S.area<ONE_TONE or fl['name'] in tw.get('flat',()))
         if b>.2:                                    # thicken thin limbs
             B = S.buffer(b,join_style=2,mitre_limit=2.2); rim = B.difference(S)

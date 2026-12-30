@@ -1,11 +1,11 @@
 {
-"red": "#fcdcdc #e2c5c5 #fffdf4 #e9e3d5 #650004 #b7322f #7e1617 #fffdf4 #262420 #d64143 #f27f81 #e3474c #262420",
-"orange": "#fde5cc #e3cdb7 #fffdf4 #e9e3d5 #703000 #c86e1e #8a4500 #fffdf4 #262420 #e5862e #fab06e #f29135 #262420",
-"yellow": "#fdf2c4 #e3d8b0 #fffdf4 #e9e3d5 #744f00 #ce9b11 #8d6600 #fffdf4 #262420 #e9b82c #fcdc6e #f5c535 #262420",
-"green": "#e0f2da #c9d8c3 #fffdf4 #e9e3d5 #0a4a08 #3f8e3a #215f1e #fffdf4 #262420 #5eaf56 #9bd692 #6abd62 #262420",
-"cyan": "#d8f1fa #c2d7df #fffdf4 #e9e3d5 #004363 #1f85b2 #00587a #fffdf4 #262420 #35a4d1 #76cfee #3eb1de #262420",
-"blue": "#dfeafb #c8d1e0 #fffdf4 #e9e3d5 #0f336a #3d6fbc #214783 #fffdf4 #262420 #5b90d7 #97beee #689de2 #262420",
-"purple": "#ebe4f9 #d3ccde #fffdf4 #e9e3d5 #351c64 #6c4fb2 #47307c #fffdf4 #262420 #8b70cf #bda9e9 #987ddb #262420",
-"gray": "#eceef1 #d4d5d7 #fffdf4 #e9e3d5 #292e34 #5d646d #3b4147 #fffdf4 #262420 #7f868f #bcc1c7 #8d949d #262420",
-"original": "#d6e8d6 #bdcfbd #fffdf4 #e9e3d5 #060608 #212025 #131215 #fffdf4 #262420 #d7680c #ffb065 #f08b20 #262420"
+"red": "#fcdcdc #e2c5c5 #fffdf4 #e9e3d5 #650004 #b8322f #801717 #fffdf4 #262420 #d64143 #f27f81 #e3474c #262420",
+"orange": "#fde5cc #e3cdb7 #fffdf4 #e9e3d5 #703000 #c96e1e #8b4600 #fffdf4 #262420 #e5862e #fab06e #f29135 #262420",
+"yellow": "#fdf2c4 #e3d8b0 #fffdf4 #e9e3d5 #744f00 #cf9c12 #8e6700 #fffdf4 #262420 #e9b82c #fcdc6e #f5c535 #262420",
+"green": "#e0f2da #c9d8c3 #fffdf4 #e9e3d5 #0a4a08 #3f8f3a #22601e #fffdf4 #262420 #5eaf56 #9bd692 #6abd62 #262420",
+"cyan": "#d8f1fa #c2d7df #fffdf4 #e9e3d5 #004363 #1f86b3 #00597c #fffdf4 #262420 #35a4d1 #76cfee #3eb1de #262420",
+"blue": "#dfeafb #c8d1e0 #fffdf4 #e9e3d5 #0f336a #3d6fbd #224884 #fffdf4 #262420 #5b90d7 #97beee #689de2 #262420",
+"purple": "#ebe4f9 #d3ccde #fffdf4 #e9e3d5 #351c64 #6c4fb3 #48307d #fffdf4 #262420 #8b70cf #bda9e9 #987ddb #262420",
+"gray": "#eceef1 #d4d5d7 #fffdf4 #e9e3d5 #292e34 #5d646d #3c4148 #fffdf4 #262420 #7f868f #bcc1c7 #8d949d #262420",
+"original": "#d6e8d6 #bdcfbd #fffdf4 #e9e3d5 #060608 #222025 #131216 #fdb357 #262420 #d7680c #ffb065 #f08b20 #262420"
 }

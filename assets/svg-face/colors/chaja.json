@@ -1,11 +1,11 @@
 {
-"red": "#fcdcdc #e2c5c5 #ed6a6c #d64143 #f1787b #df4549 #262420 #fffdf4 #9d2524 #650004 #f27d7f #e2474b #821818 #fffdf4 #262420",
-"orange": "#fde5cc #e3cdb7 #f7a45a #e5862e #f9ac68 #ee8d33 #262420 #fffdf4 #ab5a0f #703000 #f9af6c #f19035 #8e4800 #fffdf4 #262420",
-"yellow": "#fdf2c4 #e3d8b0 #f9d35b #e9b82c #fbda68 #f1c132 #262420 #fffdf4 #b08200 #744f00 #fcdc6d #f4c434 #916a00 #fffdf4 #262420",
-"green": "#e0f2da #c9d8c3 #88cd80 #5daf56 #95d38c #66b95e #262420 #fffdf4 #31782d #0a4a08 #99d691 #6abc61 #23621f #fffdf4 #262420",
-"cyan": "#d8f1fa #c2d7df #62c4e9 #35a4d1 #70cbed #3badda #262420 #fffdf4 #107098 #004363 #74ceee #3db0dd #005b7e #fffdf4 #262420",
-"blue": "#dfeafb #c8d1e0 #85b2e9 #5b8fd7 #92baec #6499de #262420 #fffdf4 #305ca1 #0f336a #96bded #679ce1 #234a86 #fffdf4 #262420",
-"purple": "#ebe4f9 #d3ccde #af98e4 #8b6fcf #b8a4e7 #9479d7 #262420 #fffdf4 #5a4099 #351c64 #bca8e9 #977cda #49327f #fffdf4 #262420",
-"gray": "#eceef1 #d4d5d7 #aaafb7 #7e858e #b6bbc2 #899099 #262420 #fffdf4 #4d535b #292e34 #bbc0c6 #8c939c #3e434a #fffdf4 #262420",
-"original": "#d3eaf1 #bad1d8 #8f959d #737a83 #969ca4 #7a818a #262420 #fffdf4 #4c5158 #292d32 #999fa7 #7d848d #3d4147 #fffdf4 #262420"
+"red": "#fcdcdc #e2c5c5 #ed6a6c #d64143 #f1787b #df4549 #262420 #fffdf4 #9d2524 #650004 #f27d7f #e2474b #c13635 #262420",
+"orange": "#fde5cc #e3cdb7 #f7a45a #e5862e #f9ac68 #ee8d33 #262420 #fffdf4 #ab5a0f #703000 #f9af6c #f19035 #d17523 #262420",
+"yellow": "#fdf2c4 #e3d8b0 #f9d35b #e9b82c #fbda68 #f1c132 #262420 #fffdf4 #b08200 #744f00 #fcdc6d #f4c434 #d7a41b #262420",
+"green": "#e0f2da #c9d8c3 #88cd80 #5daf56 #95d38c #66b95e #262420 #fffdf4 #31782d #0a4a08 #99d691 #6abc61 #489842 #262420",
+"cyan": "#d8f1fa #c2d7df #62c4e9 #35a4d1 #70cbed #3badda #262420 #fffdf4 #107098 #004363 #74ceee #3db0dd #268fbc #262420",
+"blue": "#dfeafb #c8d1e0 #85b2e9 #5b8fd7 #92baec #6499de #262420 #fffdf4 #305ca1 #0f336a #96bded #679ce1 #4679c5 #262420",
+"purple": "#ebe4f9 #d3ccde #af98e4 #8b6fcf #b8a4e7 #9479d7 #262420 #fffdf4 #5a4099 #351c64 #bca8e9 #977cda #7559bb #262420",
+"gray": "#eceef1 #d4d5d7 #aaafb7 #7e858e #b6bbc2 #899099 #262420 #fffdf4 #4d535b #292e34 #bbc0c6 #8c939c #676e77 #262420",
+"original": "#d3eaf1 #bad1d8 #8f959d #737a83 #969ca4 #7a818a #262420 #fffdf4 #4c5158 #292d32 #999fa7 #7d848d #a8403d #262420"
 }

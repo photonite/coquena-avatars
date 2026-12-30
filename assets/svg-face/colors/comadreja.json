@@ -1,11 +1,11 @@
 {
-"red": "#fcdcdc #e2c5c5 #262420 #fbf8ee #e6e0d1 #ea5c5f #ce3d3e #650004 #fffdf4 #e9e3d5 #262420 #fffdf4 #ef7072",
-"orange": "#fde5cc #e3cdb7 #262420 #fbf8ee #e6e0d1 #f59c4b #de802a #703000 #fffdf4 #e9e3d5 #262420 #fffdf4 #f8a75f",
-"yellow": "#fdf2c4 #e3d8b0 #262420 #fbf8ee #e6e0d1 #f8ce4c #e2b126 #744f00 #fffdf4 #e9e3d5 #262420 #fffdf4 #fad660",
-"green": "#e0f2da #c9d8c3 #262420 #fbf8ee #e6e0d1 #7cc773 #56a74e #0a4a08 #fffdf4 #e9e3d5 #262420 #fffdf4 #8dcf84",
-"cyan": "#d8f1fa #c2d7df #262420 #fbf8ee #e6e0d1 #54bce5 #2f9cc9 #004363 #fffdf4 #e9e3d5 #262420 #fffdf4 #67c7ea",
-"blue": "#dfeafb #c8d1e0 #262420 #fbf8ee #e6e0d1 #79aae7 #5387d0 #0f336a #fffdf4 #e9e3d5 #262420 #fffdf4 #8ab5eb",
-"purple": "#ebe4f9 #d3ccde #262420 #fbf8ee #e6e0d1 #a58de1 #8267c7 #351c64 #fffdf4 #e9e3d5 #262420 #fffdf4 #b29de5",
-"gray": "#eceef1 #d4d5d7 #262420 #fbf8ee #e6e0d1 #9ea4ad #767d86 #292e34 #fffdf4 #e9e3d5 #262420 #fffdf4 #aeb4bb",
-"original": "#d6e8d6 #bdcfbd #262420 #fbf8ee #e6e0d1 #939093 #777477 #2f2d2f #fffdf4 #e9e3d5 #262420 #fffdf4 #9c999c"
+"red": "#fcdcdc #e2c5c5 #262420 #fbf8ee #e6e0d1 #ea5c5f #ce3d3e #650004 #fffdf4 #e9e3d5 #262420 #fffdf4 #262420 #ef7072",
+"orange": "#fde5cc #e3cdb7 #262420 #fbf8ee #e6e0d1 #f59c4b #de802a #703000 #fffdf4 #e9e3d5 #262420 #fffdf4 #262420 #f8a75f",
+"yellow": "#fdf2c4 #e3d8b0 #262420 #fbf8ee #e6e0d1 #f8ce4c #e2b126 #744f00 #fffdf4 #e9e3d5 #262420 #fffdf4 #262420 #fad660",
+"green": "#e0f2da #c9d8c3 #262420 #fbf8ee #e6e0d1 #7cc773 #56a74e #0a4a08 #fffdf4 #e9e3d5 #262420 #fffdf4 #262420 #8dcf84",
+"cyan": "#d8f1fa #c2d7df #262420 #fbf8ee #e6e0d1 #54bce5 #2f9cc9 #004363 #fffdf4 #e9e3d5 #262420 #fffdf4 #262420 #67c7ea",
+"blue": "#dfeafb #c8d1e0 #262420 #fbf8ee #e6e0d1 #79aae7 #5387d0 #0f336a #fffdf4 #e9e3d5 #262420 #fffdf4 #262420 #8ab5eb",
+"purple": "#ebe4f9 #d3ccde #262420 #fbf8ee #e6e0d1 #a58de1 #8267c7 #351c64 #fffdf4 #e9e3d5 #262420 #fffdf4 #262420 #b29de5",
+"gray": "#eceef1 #d4d5d7 #262420 #fbf8ee #e6e0d1 #9ea4ad #767d86 #292e34 #fffdf4 #e9e3d5 #262420 #fffdf4 #262420 #aeb4bb",
+"original": "#d6e8d6 #bdcfbd #262420 #fbf8ee #e6e0d1 #939093 #777477 #2f2d2f #fffdf4 #e9e3d5 #262420 #fffdf4 #262420 #9c999c"
 }
