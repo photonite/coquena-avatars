@@ -831,7 +831,7 @@ HEADS = {
 'lechuza':    dict(keep={'head','face','beak'}),
 'escuerzo':   dict(keep={'jaw','mouth','horns','head','eyes'}),
 'ciervo-de-los-pantanos': dict(keep={'antlers','ears','head'}),
-'tucan':      dict(keep={'head','lower','bill','bib'}),
+'tucan':      dict(eye=1, keep={'head','bib','skin','eyes','lower','bill','ridge','spot','band'}),
 'pinguino':   dict(keep={'head'}, back='''
 @body
 86,58 100,70 74,124 56,124 64,90 : 2.6

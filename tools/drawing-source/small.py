@@ -26,6 +26,8 @@ HEADSET  = {'head','ear','ears','farear','face','muzzle','mouth','jaw','brow','b
 #   drop: flaps to leave out   nodet: flaps that lose their details
 #   thin: flaps kept thin   flat: single-plane flaps   head/eye: own scale   marks: replacement details
 TWEAKS = {
+ 'tucan':       dict(exact=True, head=1, eye=1, thin=('ridge','band','feet')),
+ 'tortuga':     dict(exact=True, thin=('claws','lid','shell'), head=1),
  'yaguarete': dict(exact=True, head=1.12, thin=('eyes',), drop=('whiskers',)),
  'puma':        dict(exact=True, head=1.12, thin=('eyes',), drop=('whiskers','jaw')),
  'gato-montes': dict(exact=True, drop=('whiskers',)),

@@ -94,7 +94,7 @@ What each species' eyes look like in reference photos, and what was done to its 
 | `picaflor` | Chlorostilbon lucidus | Round and dark | Square became round | [1](https://www.inaturalist.org/photos/251801157), [2](https://www.inaturalist.org/photos/68421039) |
 | `carpintero-gigante` | Campephilus magellanicus | Round with a pale ring | Rounded, ring and pupil | [1](https://www.inaturalist.org/photos/181205548), [2](https://www.inaturalist.org/photos/48405) |
 | `loro-barranquero` | Cyanoliseus patagonus | Round, in bare white skin | Pupil rounded; white skin kept | [1](https://www.inaturalist.org/photos/157824364), [2](https://www.inaturalist.org/photos/79447975) |
-| `tucan` | Ramphastos toco | Round, in bare colored skin | Pupil rounded | [1](https://www.inaturalist.org/photos/40385032), [2](https://www.inaturalist.org/photos/63281117) |
+| `tucan` | Ramphastos toco | Round, in bare colored skin | Dark eye in a blue ring, set in the orange skin | [1](https://www.inaturalist.org/photos/40385032), [2](https://www.inaturalist.org/photos/63281117) |
 | `martin-pescador-grande` | Megaceryle torquata | Round and dark | Square became round | [1](https://www.inaturalist.org/photos/734984735), [2](https://www.inaturalist.org/photos/123895524) |
 | `tero` | Vanellus chilensis | Large, round, with a colored ring | Rounded, ring and pupil | [1](https://www.inaturalist.org/photos/117300325), [2](https://www.inaturalist.org/photos/240697927) |
 | `chaja` | Chauna torquata | Round, in bare red skin | Dark pupil on the red skin | [1](https://www.inaturalist.org/photos/38531996), [2](https://www.inaturalist.org/photos/533895070) |
@@ -113,7 +113,7 @@ What each species' eyes look like in reference photos, and what was done to its 
 |---|---|---|---|---|
 | `escuerzo` | Ceratophrys ornata | Flat pupils under raised, horn-like lids | Not changed; it really looks stern | [1](https://www.inaturalist.org/photos/56844916), [2](https://www.inaturalist.org/photos/106327834) |
 | `rana-mono-chaquena` | Phyllomedusa sauvagii | Large, with upright slit pupils | Not changed | [1](https://www.inaturalist.org/photos/112334035), [2](https://www.inaturalist.org/photos/68150) |
-| `tortuga` | Chelonoidis chilensis | Round and dark | Square became round | [1](https://www.inaturalist.org/photos/253536041), [2](https://www.inaturalist.org/photos/459537671) |
+| `tortuga` | Chelonoidis chilensis | Round and dark | Small dark eye under a lid plane | [1](https://www.inaturalist.org/photos/253536041), [2](https://www.inaturalist.org/photos/459537671) |
 | `yacare` | Caiman yacare | Raised, with an upright slit pupil | Yellow iris with an upright slit, on a raised bump under a level lid; face style: on the outer side of the bumps, dark-rimmed, slanting under heavy crests (owner asked for a threatening look) | [1](https://www.inaturalist.org/photos/734985723), [2](https://www.inaturalist.org/photos/52682) |
 | `lagarto-overo` | Salvator merianae | Small and round | Square became round | [1](https://www.inaturalist.org/photos/108613356), [2](https://www.inaturalist.org/photos/97395152) |
 | `boa-curiyu` | Eunectes notaeus | Small and round, high on the head | Rounded, made smaller | [1](https://www.inaturalist.org/photos/221099625), [2](https://www.inaturalist.org/photos/10989009) |
