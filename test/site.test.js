@@ -45,7 +45,7 @@ test("the code samples on the page work", () => {
   const expected = avatar("user-123", { variant: face, color: "original" });
   assert.equal(run(`${sample("js")}\nprocess.stdout.write(svg);`), expected);
 
-  assert.equal(run(`${sample("imports")}\nprocess.stdout.write(String(Object.keys(mine).length));`), "30");
+  assert.equal(run(`${sample("imports")}\nprocess.stdout.write(String(Object.keys(mine).length));`), "37");
 
   const jsx = sample("react").replace("\n<Avatar", "\nconst element = <Avatar");
   const { code } = transformSync(jsx, { loader: "jsx", jsx: "automatic" });

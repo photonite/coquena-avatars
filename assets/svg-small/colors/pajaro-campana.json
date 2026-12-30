@@ -1,0 +1,11 @@
+{
+"red": "#fcdcdc #e2c5c5 #f0eadc #d8d1c0 #d74144 #b12f2c #fffdf4 #f6f1e4 #f8f3e7 #e6e0d1 #650004 #fbf8ee #ece7d9 #ddd6c5 #c13635 #a42826 #650004 #fffdf4 #f8f3e7 #ece7d9 #ef7072 #e5484d #d33f41 #262420 #aa2c29 #891b1b #962221",
+"orange": "#fde5cc #e3cdb7 #f0eadc #d8d1c0 #e6872f #c1691a #fffdf4 #f6f1e4 #f8f3e7 #e6e0d1 #703000 #fbf8ee #ece7d9 #ddd6c5 #d17523 #b25f13 #703000 #fffdf4 #f8f3e7 #ece7d9 #f8a75f #f39236 #e2832d #262420 #ba6417 #954c02 #a4560a",
+"yellow": "#fdf2c4 #e3d8b0 #f0eadc #d8d1c0 #eab92d #c7960c #fffdf4 #f6f1e4 #f8f3e7 #e6e0d1 #744f00 #fbf8ee #ece7d9 #ddd6c5 #d7a41b #b78900 #744f00 #fffdf4 #f8f3e7 #ece7d9 #fad660 #f6c636 #e6b529 #262420 #bf8f04 #997000 #a87c00",
+"green": "#e0f2da #c9d8c3 #f0eadc #d8d1c0 #5eb057 #3b8937 #fffdf4 #f6f1e4 #f8f3e7 #e6e0d1 #0a4a08 #fbf8ee #ece7d9 #ddd6c5 #489842 #347e30 #0a4a08 #fffdf4 #f8f3e7 #ece7d9 #8dcf84 #6cbf63 #5aac52 #262420 #388433 #266823 #2d7329",
+"cyan": "#d8f1fa #c2d7df #f0eadc #d8d1c0 #36a5d2 #1b81ac #fffdf4 #f6f1e4 #f8f3e7 #e6e0d1 #004363 #fbf8ee #ece7d9 #ddd6c5 #268fbc #14769f #004363 #fffdf4 #f8f3e7 #ece7d9 #67c7ea #3fb3e0 #32a1ce #262420 #187ba5 #036185 #0c6b92",
+"blue": "#dfeafb #c8d1e0 #f0eadc #d8d1c0 #5c90d8 #3a6ab6 #fffdf4 #f6f1e4 #f8f3e7 #e6e0d1 #0f336a #fbf8ee #ece7d9 #ddd6c5 #4679c5 #3361a8 #0f336a #fffdf4 #f8f3e7 #ece7d9 #8ab5eb #6a9fe3 #588cd4 #262420 #3666af #264f8d #2d589b",
+"purple": "#ebe4f9 #d3ccde #f0eadc #d8d1c0 #8c71d0 #684bac #fffdf4 #f6f1e4 #f8f3e7 #e6e0d1 #351c64 #fbf8ee #ece7d9 #ddd6c5 #7559bb #5f449f #351c64 #fffdf4 #f8f3e7 #ece7d9 #b29de5 #9a7fdc #876ccc #262420 #6348a6 #4d3586 #563c92",
+"gray": "#eceef1 #d4d5d7 #f0eadc #d8d1c0 #808790 #596068 #fffdf4 #f6f1e4 #f8f3e7 #e6e0d1 #292e34 #fbf8ee #ece7d9 #ddd6c5 #676e77 #515760 #292e34 #fffdf4 #f8f3e7 #ece7d9 #aeb4bb #8f969f #7b828b #262420 #555c64 #41474e #494f57",
+"original": "#d6e8d6 #bdcfbd #f0eadc #d8d1c0 #7f6144 #62482e #f2f0e7 #f1eee5 #f2efe5 #dfdcd3 #013829 #efebe0 #e4e0d4 #d1cdc2 #464443 #383735 #013829 #fffdf4 #f8f3e7 #ece7d9 #6aab93 #4f9a80 #428a71 #262420 #1a2221 #121918 #215b48"
+}

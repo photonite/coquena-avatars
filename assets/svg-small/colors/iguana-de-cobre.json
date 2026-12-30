@@ -1,0 +1,11 @@
+{
+"red": "#fcdcdc #e2c5c5 #a42826 #9d2524 #ed696b #dc4447 #e85659 #ca3b3b #f07779 #ec6668 #e64c50 #e74f53 #d54043 #c53938 #962221 #f6f1e4 #ee6c6e #dc4447 #d33f41 #e85659 #ee6c6e #dc4447 #e85256 #650004 #f17a7c #f48487 #e85659 #e3474b #c53938 #262420",
+"orange": "#fde5cc #e3cdb7 #b25f13 #ab5a0f #f7a358 #eb8b31 #f59945 #da7c28 #f9ab66 #f7a155 #f3943a #f4953e #e4852e #d57925 #a4560a #f6f1e4 #f7a55c #eb8b31 #e2832d #f59945 #f7a55c #eb8b31 #f49741 #703000 #f9ad69 #fab373 #f59945 #f19035 #d57925 #262420",
+"yellow": "#fdf2c4 #e3d8b0 #b78900 #b08200 #f9d359 #eebd30 #f7cb46 #dead22 #fbd967 #f9d156 #f6c73a #f7c93e #e8b72b #dba81f #a87c00 #f6f1e4 #fad45c #eebd30 #e6b529 #f7cb46 #fad45c #eebd30 #f7ca42 #744f00 #fbda6a #fcdf74 #f7cb46 #f4c434 #dba81f #262420",
+"green": "#e0f2da #c9d8c3 #347e30 #31782d #87cc7e #63b55b #77c46e #51a24a #93d28b #84cb7b #6fc066 #71c269 #5cae55 #4d9d46 #2d7329 #f6f1e4 #8ace81 #63b55b #5aac52 #77c46e #8ace81 #63b55b #74c36b #0a4a08 #96d48e #a0d998 #77c46e #6abd61 #4d9d46 #262420",
+"cyan": "#d8f1fa #c2d7df #14769f #107098 #60c3e8 #39aad7 #4db9e3 #2c98c5 #6ecaec #5dc1e7 #43b5e1 #46b6e2 #34a3d0 #2993c0 #0c6b92 #f6f1e4 #63c5e9 #39aad7 #32a1ce #4db9e3 #63c5e9 #39aad7 #4ab8e2 #004363 #71cced #7bd2f0 #4db9e3 #3db1de #2993c0 #262420",
+"blue": "#dfeafb #c8d1e0 #3361a8 #305ca1 #84b1e9 #6195db #74a6e5 #4f82cc #90b9ec #81afe9 #6da1e4 #6fa3e4 #5a8ed6 #4a7dc8 #2d589b #f6f1e4 #87b3ea #6195db #588cd4 #74a6e5 #87b3ea #6195db #72a4e5 #0f336a #93bbed #9dc2ef #74a6e5 #689de1 #4a7dc8 #262420",
+"purple": "#ebe4f9 #d3ccde #5f449f #5a4099 #ad97e4 #9075d4 #a289df #7e62c3 #b7a3e7 #ab95e3 #9c81dd #9e84de #896ece #795dbf #563c92 #f6f1e4 #b09ae4 #9075d4 #876ccc #a289df #b09ae4 #9075d4 #a086de #351c64 #baa6e8 #c1aeea #a289df #987dda #795dbf #262420",
+"gray": "#eceef1 #d4d5d7 #515760 #4d535b #a8aeb6 #858c95 #999fa8 #717881 #b5bac1 #a6acb3 #9198a1 #949ba3 #7d848d #6c737c #494f57 #f6f1e4 #abb1b8 #858c95 #7b828b #999fa8 #abb1b8 #858c95 #969da6 #292e34 #b8bdc4 #c2c6cc #999fa8 #8c939c #6c737c #262420",
+"original": "#f6e9d0 #dccfb7 #6b5d11 #66590e #b1a154 #9b8a34 #a89845 #8a7a27 #b7a960 #afa052 #a4943d #a69540 #94842f #867624 #281e0d #e8deab #b2a357 #9b8a34 #92822d #a89845 #b2a357 #9b8a34 #a79742 #3d3200 #b9ab63 #beb16c #a89845 #a19038 #867624 #262420"
+}

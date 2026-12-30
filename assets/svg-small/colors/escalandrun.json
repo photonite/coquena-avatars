@@ -1,0 +1,11 @@
+{
+"red": "#fcdcdc #e2c5c5 #962221 #ea5c5f #d74144 #bc3432 #ee6c6e #d33f41 #ca3b3b #bc3432 #f38183 #ee6c6e #e85659 #e85256 #dc4447 #ca3b3b #faf7ec #ece7d9 #f3eee0 #a42826 #c53938 #c13635 #bc3432 #aa2c29 #a42826 #262420 #fffdf4 #eb6265 #ce3d3e",
+"orange": "#fde5cc #e3cdb7 #a4560a #f59c4b #e6872f #cd7220 #f7a55c #e2832d #da7c28 #cd7220 #fab170 #f7a55c #f59945 #f49741 #eb8b31 #da7c28 #faf7ec #ece7d9 #f3eee0 #b25f13 #d57925 #d17523 #cd7220 #ba6417 #b25f13 #262420 #fffdf4 #f6a052 #de802a",
+"yellow": "#fdf2c4 #e3d8b0 #a87c00 #f8ce4c #eab92d #d3a017 #fad45c #e6b529 #dead22 #d3a017 #fcdd71 #fad45c #f7cb46 #f7ca42 #eebd30 #dead22 #faf7ec #ece7d9 #f3eee0 #b78900 #dba81f #d7a41b #d3a017 #bf8f04 #b78900 #262420 #fffdf4 #f9d053 #e2b126",
+"green": "#e0f2da #c9d8c3 #2d7329 #7cc773 #5eb057 #44943e #8ace81 #5aac52 #51a24a #44943e #9dd794 #8ace81 #77c46e #74c36b #63b55b #51a24a #faf7ec #ece7d9 #f3eee0 #347e30 #4d9d46 #489842 #44943e #388433 #347e30 #262420 #fffdf4 #81ca79 #56a74e",
+"cyan": "#d8f1fa #c2d7df #0c6b92 #54bce5 #36a5d2 #228ab7 #63c5e9 #32a1ce #2c98c5 #228ab7 #78d0ef #63c5e9 #4db9e3 #4ab8e2 #39aad7 #2c98c5 #faf7ec #ece7d9 #f3eee0 #14769f #2993c0 #268fbc #228ab7 #187ba5 #14769f #262420 #fffdf4 #5ac0e7 #2f9cc9",
+"blue": "#dfeafb #c8d1e0 #2d589b #79aae7 #5c90d8 #4174c1 #87b3ea #588cd4 #4f82cc #4174c1 #9ac0ee #87b3ea #74a6e5 #72a4e5 #6195db #4f82cc #faf7ec #ece7d9 #f3eee0 #3361a8 #4a7dc8 #4679c5 #4174c1 #3666af #3361a8 #262420 #fffdf4 #7fade8 #5387d0",
+"purple": "#ebe4f9 #d3ccde #563c92 #a58de1 #8c71d0 #7054b7 #b09ae4 #876ccc #7e62c3 #7054b7 #beabea #b09ae4 #a289df #a086de #9075d4 #7e62c3 #faf7ec #ece7d9 #f3eee0 #5f449f #795dbf #7559bb #7054b7 #6348a6 #5f449f #262420 #fffdf4 #a992e2 #8267c7",
+"gray": "#eceef1 #d4d5d7 #494f57 #9ea4ad #808790 #626972 #abb1b8 #7b828b #717881 #626972 #bec3c9 #abb1b8 #999fa8 #969da6 #858c95 #717881 #faf7ec #ece7d9 #f3eee0 #515760 #6c737c #676e77 #626972 #555c64 #515760 #262420 #fffdf4 #a3a9b1 #767d86",
+"original": "#d3eaf1 #bad1d8 #535045 #989385 #837f71 #6d685c #9f9a8e #807b6e #787367 #6d685c #aaa599 #9f9a8e #959082 #938e81 #878275 #787367 #faf7ec #ece7d9 #f3eee0 #3a362f #4b473e #49443c #464239 #3d3931 #3a362f #262420 #fffdf4 #9a9689 #7c776a"
+}

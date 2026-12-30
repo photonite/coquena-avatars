@@ -1,6 +1,6 @@
 """Rebuild every avatar:  pip install shapely && python3 build.py
 
-  ../svg/<animal>.svg                   default paper (86 files)
+  ../svg/<animal>.svg                   default paper (107 files)
   ../svg/colors/<animal>.json           its colour values in every paper and in its natural colours, in the order the SVG uses them
   ../svg-small/...                      same names, simplified for about 16-48 px
   ../svg-face/...                       same names, faces (front-on where it reads)
@@ -12,9 +12,9 @@ from urllib.parse import quote
 from engine import render, PAPERS
 from small import render_small
 from faces import render_face
-import animals_a, animals_b, animals_c, animals_d, animals_e, animals_f, animals_g, animals_h
+import animals_a, animals_b, animals_c, animals_d, animals_e, animals_f, animals_g, animals_h, animals_i
 
-ANIMALS = {**animals_a.A, **animals_b.A, **animals_c.A, **animals_d.A, **animals_e.A, **animals_f.A, **animals_g.A, **animals_h.A}
+ANIMALS = {**animals_a.A, **animals_b.A, **animals_c.A, **animals_d.A, **animals_e.A, **animals_f.A, **animals_g.A, **animals_h.A, **animals_i.A}
 LABELS = {'yaguarete':'Yaguareté','gato-montes':'Gato montés','zorro-gris':'Zorro gris','aguara-guazu':'Aguará guazú',
  'vicuna':'Vicuña','pudu':'Pudú','coati':'Coatí','caraya':'Carayá','pinguino':'Pingüino','lobo-marino':'Lobo marino',
  'pecari':'Pecarí','oso-hormiguero':'Oso hormiguero','condor':'Cóndor','nandu':'Ñandú','tucan':'Tucán','yacare':'Yacaré',
@@ -29,7 +29,28 @@ LABELS = {'yaguarete':'Yaguareté','gato-montes':'Gato montés','zorro-gris':'Zo
  'bailarin-azul':'Bailarín azul','aguara-pope':'Aguará popé','yaguarundi':'Yaguarundí',
  'martin-pescador-grande':'Martín pescador grande','ostrero-austral':'Ostrero austral','rana-mono-chaquena':'Rana mono chaqueña',
  'pecho-colorado':'Pecho colorado','falsa-coral':'Falsa coral','nutria-gigante':'Nutria gigante',
- 'delfin-franciscana':'Delfín franciscana','oso-de-anteojos':'Oso de anteojos'}
+ 'delfin-franciscana':'Delfín franciscana','oso-de-anteojos':'Oso de anteojos',
+ 'escalandrun':'Escalandrún',
+ 'caraya-rojo':'Carayá rojo',
+ 'falso-vampiro-orejon':'Falso vampiro orejón',
+ 'tuco-tuco':'Tuco-tuco',
+ 'ocelote':'Ocelote',
+ 'guacamayo-rojo':'Guacamayo rojo',
+ 'guacamayo-verde':'Guacamayo verde',
+ 'loro-vinoso':'Loro vinoso',
+ 'cardenal-amarillo':'Cardenal amarillo',
+ 'pajaro-campana':'Pájaro campana',
+ 'tortuga-laud':'Tortuga laúd',
+ 'tortuga-verde':'Tortuga verde',
+ 'iguana-de-cobre':'Iguana de cobre',
+ 'geco-marcado':'Geco marcado',
+ 'rana-de-fitz-roy':'Rana de Fitz Roy',
+ 'zorro-vinagre':'Zorro vinagre',
+ 'cuica-de-agua':'Cuica de agua',
+ 'mirikina':'Mirikiná',
+ 'cai-negro':'Mono caí negro',
+ 'yetapa-de-collar':'Yetapá de collar',
+ 'pinguino-penacho-amarillo':'Pingüino penacho amarillo'}
 
 def avatar(name, paper=None, draw=render):
     default, opts, src = ANIMALS[name]

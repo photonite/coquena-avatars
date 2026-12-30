@@ -1,0 +1,11 @@
+{
+"red": "#fcdcdc #e2c5c5 #e85659 #aa2c29 #f07375 #eb5f62 #e5484d #d13e40 #e0464a #ce3d3e #f07375 #e3474b #ed696b #faf6ea #650004 #f07779 #ed696b #e85256 #d54043 #f6f1e4 #262420 #c53938 #650004 #eb6265 #f27e80 #fbf8ee #f3eee0",
+"orange": "#fde5cc #e3cdb7 #f59945 #ba6417 #f8a963 #f69e4f #f39236 #e0822b #ef8e34 #de802a #f8a963 #f19035 #f7a358 #faf6ea #703000 #f9ab66 #f7a358 #f49741 #e4852e #f6f1e4 #262420 #d57925 #703000 #f6a052 #f9af6d #fbf8ee #f3eee0",
+"yellow": "#fdf2c4 #e3d8b0 #f7cb46 #bf8f04 #fad763 #f8cf50 #f6c636 #e4b328 #f2c233 #e2b126 #fad763 #f4c434 #f9d359 #faf6ea #744f00 #fbd967 #f9d359 #f7ca42 #e8b72b #f6f1e4 #262420 #dba81f #744f00 #f9d053 #fcdc6d #fbf8ee #f3eee0",
+"green": "#e0f2da #c9d8c3 #77c46e #388433 #90d188 #7fc876 #6cbf63 #58a950 #67ba5f #56a74e #90d188 #6abd61 #87cc7e #faf6ea #0a4a08 #93d28b #87cc7e #74c36b #5cae55 #f6f1e4 #262420 #4d9d46 #0a4a08 #81ca79 #9ad691 #fbf8ee #f3eee0",
+"cyan": "#d8f1fa #c2d7df #4db9e3 #187ba5 #6ac9eb #57bee6 #3fb3e0 #319ecc #3caedb #2f9cc9 #6ac9eb #3db1de #60c3e8 #faf6ea #004363 #6ecaec #60c3e8 #4ab8e2 #34a3d0 #f6f1e4 #262420 #2993c0 #004363 #5ac0e7 #75ceee #fbf8ee #f3eee0",
+"blue": "#dfeafb #c8d1e0 #74a6e5 #3666af #8db7eb #7cabe7 #6a9fe3 #5589d2 #659adf #5387d0 #8db7eb #689de1 #84b1e9 #faf6ea #0f336a #90b9ec #84b1e9 #72a4e5 #5a8ed6 #f6f1e4 #262420 #4a7dc8 #0f336a #7fade8 #96bded #fbf8ee #f3eee0",
+"purple": "#ebe4f9 #d3ccde #a289df #6348a6 #b5a0e6 #a790e1 #9a7fdc #8569c9 #957ad8 #8267c7 #b5a0e6 #987dda #ad97e4 #faf6ea #351c64 #b7a3e7 #ad97e4 #a086de #896ece #f6f1e4 #262420 #795dbf #351c64 #a992e2 #bca8e9 #fbf8ee #f3eee0",
+"gray": "#eceef1 #d4d5d7 #999fa8 #555c64 #b2b7be #a1a7af #8f969f #787f88 #8a919a #767d86 #b2b7be #8c939c #a8aeb6 #faf6ea #292e34 #b5bac1 #a8aeb6 #969da6 #7d848d #f6f1e4 #262420 #6c737c #292e34 #a3a9b1 #bbc0c7 #fbf8ee #f3eee0",
+"original": "#f6e9d0 #dccfb7 #83694e #715331 #b5946f #ad8a62 #a47f55 #916f47 #a07b52 #8f6d46 #b5946f #a27d53 #e8c9af #f4943b #3e280d #b79671 #b08e68 #a8845b #95724a #f6f1e4 #262420 #876640 #3e280d #ae8b64 #ba9a76 #fbf8ee #f3eee0"
+}

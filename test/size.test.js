@@ -23,7 +23,7 @@ test("a bundle holds only the imported animals", async () => {
   assert.equal(animalsIn(await bundle('import llama from "coquena-avatars/face/llama";', "{ llama }")), 1);
   assert.equal(animalsIn(await byName("face", ["llama", "puma"])), 2);
   assert.equal(animalsIn(await bundle('import birds from "coquena-avatars/face/birds";', "birds")), groups.birds.length);
-  assert.equal(animalsIn(await bundle('import face from "coquena-avatars/face";', "face")), 86);
+  assert.equal(animalsIn(await bundle('import face from "coquena-avatars/face";', "face")), 107);
 });
 
 // A mix of large and small drawings, for the rows with a number of animals.
@@ -36,7 +36,7 @@ test("the sizes in the README are true", async () => {
   for (const [, count, kind, ...sizes] of rows) {
     for (const [i, style] of ["face", "small", "full"].entries()) {
       const set = groups[kind] ? `${style}/${kind}` : style;
-      const whole = kind in groups || count === "86";
+      const whole = kind in groups || count === "107";
       const code = whole ? await bundle(`import set from "coquena-avatars/${set}";`, "set") : await byName(style, mix.slice(0, count));
       assert.equal(animalsIn(code), Number(count));
       const size = gzipSync(code).length / 1000;
