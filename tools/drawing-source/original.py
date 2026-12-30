@@ -45,7 +45,7 @@ NATURAL = {
  'nandu':        ('grass','#8f8376',{'leg':'#a89a82','farleg':'#8f8370','beak':'#a08a6c'}),
  'hornero':      ('sky','#b9713c',{'nest':'#a98a68','wall':'#a98a68','door':'#5b4635','legs':'#7d6a5c'}),
  'tucan':        ('forest','#343238',{'head:w':'#f0a030','bill':'#f28c22','lower':'#e8741c','feet':'#6f7f94'}),
- 'yacare':       ('water','#75804e',{'mouth':'#d68f82'}),
+ 'yacare':       ('water','#566048',{'mouth':'#e0a598','eyes:w':'#e8c04e','lower':'#d3c691','lower~':'#4c543c','body:w':'#dccf9c','tail:w':'#dccf9c'}),
  'flamenco':     ('water','#f58a9a',{'leg':'#b9a7a2','farleg':'#a39490'}),
  'ballena-franca':('water','#4b535e',{'callos':'#d5cab8'}),
  'orca':         ('water','#31353e',{}),

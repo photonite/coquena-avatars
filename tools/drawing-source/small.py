@@ -41,7 +41,7 @@ TWEAKS = {
  'pecari':      dict(drop=('bristle','farear')),
  'condor':      dict(head=1.2, nodet=('tail','panel','panelR')),
  'nandu':       dict(flat=('plumes',)),
- 'yacare':      dict(drop=('tailscutes','teethU','farlegs'), flat=('front','hind')),
+ 'yacare':      dict(exact=True, head=1.1, thin=('teethU','teethL')),
  'ballena-franca': dict(nodet=('baleen',), drop=('farfin',)),
  'escuerzo':    dict(marks={'head':'~ 100,66 84,60 88,80 100,92 : 4.4\n~ 100,66 116,60 112,80 100,92 : 5.4\n'}),
  'dorado':      dict(nodet=('body',), drop=('teeth',)),
