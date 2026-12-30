@@ -1,6 +1,6 @@
 # Body notes
 
-Each whole animal was compared with photos of its species in natural colors. The photos are the ones linked in `eyes.md`, plus others of the same species on iNaturalist. "Face" marks a change made only in the face style. The owner reviewed the first round and named 15 animals whose build was still wrong. The other 71 were then compared again for build, neck, legs, tail and face shape. Similar species were then compared side by side in natural colors and in one shared color, and the ones that looked alike were given the features that separate them. New poses: `aguara-guazu`, `aguila-harpia`, `chinchilla`, `condor`, `gato-andino`, `gato-montes`, `mara`, `oso-melero`, `puma`, `quirquincho` and `yaguarundi`.
+Each whole animal was compared with photos of its species in natural colors. The photos are the ones linked in `eyes.md`, plus others of the same species on iNaturalist. "Face" marks a change made only in the face style. The owner reviewed the first round and named 15 animals whose build was still wrong. The other 71 were then compared again for build, neck, legs, tail and face shape. Similar species were then compared side by side in natural colors and in one shared color, and the ones that looked alike were given the features that separate them. All 86 were then reviewed for folds that paper could make: limbs share corners with the body instead of lying on it, ears are creased from tip to foot with no shadow at the foot and their crease runs on into the head (side views), armadillo shells are pleats with the legs coming from under them, perching feet are two creased toes, and spots and stripes follow the creases. New poses: `aguara-guazu`, `aguila-harpia`, `chinchilla`, `condor`, `gato-andino`, `gato-montes`, `mara`, `oso-melero`, `puma`, `quirquincho` and `yaguarundi`.
 
 ## Corrected
 
@@ -15,7 +15,7 @@ Each whole animal was compared with photos of its species in natural colors. The
 | `vizcacha` | Slim body, paddle tail, rabbit ears | Round heavy body, short bushy tail, short rounded ears |
 | `chinchilla` | Slim body, very large ears | Plump, sits up facing forward with its hands at its chest and a raised bushy tail; large ears set wide, each creased from its tip toward the eye with the lower plane lighter; few large planes; pale whiskers in front, small white muzzle, folded pink nose; plain white belly; arms, hands, legs and feet each in their own tone, with the darker body between them |
 | `coipo` | Bear-like ears, very long teeth | Small low ears (face), shorter teeth (face) |
-| `tapir` | Short body, large head, ear almost all white | Longer body, smaller head with a drooping trunk, short mane; ear white only at the rim |
+| `tapir` | Short body, large head, ear almost all white | Long barrel body heaviest at the rump, folded from a few large planes, legs as creased strips under it; low mane from the forehead to the shoulders; short trunk hooked over the mouth; pale cheek and throat; round ears, white only along the top edge; legs darker than the body, feet as pale pleats, 4 toes in front and 3 behind |
 | `quirquincho` | Sat upright like a kangaroo; rabbit ears | Walks on all fours with a low shell and pale fringe; short rounded ears |
 | `pichiciego` | Domed like other armadillos; black nose | Long, low, tube-shaped shell cut off flat at the back, with white fur around it and below; pink nose |
 | `tatu-carreta` | Large square ears, short tail, black nose; five wide bands | Small ears, longer tail, many narrow bands, larger claws; nose in the body color |
@@ -57,7 +57,7 @@ Each whole animal was compared with photos of its species in natural colors. The
 | `elefante-marino` | Trunk hung down like an elephant's | Short, bulky trunk |
 | `foca-de-weddell` | Head too large for the body | Smaller head, fatter body |
 | `tonina-overa` | Body half black | White body; only head, fins and tail are dark |
-| `zorro-gris` | White tail tip | Black tail tip |
+| `zorro-gris` | Ears looked apart from the head; legs and haunch were loose panels | Lycalopex griseus, not the North American gray fox (Urocyon) in the owner's first photos: grizzled gray back, gray-brown head and cheeks, reddish ears, muzzle and legs, white only beside the nose and on the throat and chest, dark patch on the thigh, bushy tail low along the ground with a black tip; ears start at the head's corners and the near one runs on down the head; folded after the owner's paper foxes: center ridge from forehead to nose, large broad ears folded into the forehead, gray cheeks out to a point, level almond eyes, slim muzzle; body in few large planes |
 | `carancho` | Bill too large | Shorter bill |
 | `flamenco` | Short neck and legs | Long S-curved neck, long legs; greyish legs in natural color |
 | `pacu` | Bright orange belly | Pale yellowish belly in natural color |

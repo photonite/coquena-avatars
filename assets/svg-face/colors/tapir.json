@@ -1,11 +1,11 @@
 {
-"red": "#fcdcdc #e2c5c5 #aa2c29 #eb6062 #c93a3b #7c1516 #262420 #e74f53 #fffdf4",
-"orange": "#fde5cc #e3cdb7 #ba6417 #f69e4f #d97c27 #874300 #262420 #f4953e #fffdf4",
-"yellow": "#fdf2c4 #e3d8b0 #bf8f04 #f8cf50 #deac22 #8a6400 #262420 #f7c93e #fffdf4",
-"green": "#e0f2da #c9d8c3 #388433 #7fc876 #50a14a #205d1c #262420 #71c269 #fffdf4",
-"cyan": "#d8f1fa #c2d7df #187ba5 #57bee6 #2c97c4 #005678 #262420 #46b6e2 #fffdf4",
-"blue": "#dfeafb #c8d1e0 #3666af #7cace7 #4e81cc #204680 #262420 #6fa3e4 #fffdf4",
-"purple": "#ebe4f9 #d3ccde #6348a6 #a890e1 #7d61c3 #452e79 #262420 #9e84de #fffdf4",
-"gray": "#eceef1 #d4d5d7 #555c64 #a1a7af #707780 #3a3f46 #262420 #949ba3 #fffdf4",
-"original": "#d6e8d6 #bdcfbd #4b4039 #796c64 #5e514a #332a25 #262420 #73665e #fffdf4"
+"red": "#fcdcdc #e2c5c5 #b12f2c #bb3431 #f6f1e4 #650004 #ef7173 #d54043 #f58b8e #e85256 #d33f41 #262420 #d64143 #ef7072 #b12f2c #f9f5e9",
+"orange": "#fde5cc #e3cdb7 #c1691a #cc7120 #f6f1e4 #703000 #f8a861 #e4852e #fbb77a #f49741 #e2832d #262420 #e5862e #f8a75f #c1691a #f9f5e9",
+"yellow": "#fdf2c4 #e3d8b0 #c7960c #d29f16 #f6f1e4 #744f00 #fad662 #e8b72b #fde27a #f7ca42 #e6b529 #262420 #e9b82c #fad660 #c7960c #f9f5e9",
+"green": "#e0f2da #c9d8c3 #3b8937 #42933d #f6f1e4 #0a4a08 #8fd086 #5cae55 #a6dc9e #74c36b #5aac52 #262420 #5daf55 #8dcf84 #3b8937 #f9f5e9",
+"cyan": "#d8f1fa #c2d7df #1b81ac #2289b6 #f6f1e4 #004363 #69c8eb #34a3d0 #82d6f2 #4ab8e2 #32a1ce #262420 #35a4d1 #67c7ea #1b81ac #f9f5e9",
+"blue": "#dfeafb #c8d1e0 #3a6ab6 #4073c0 #f6f1e4 #0f336a #8cb6eb #5a8ed6 #a3c6f0 #72a4e5 #588cd4 #262420 #5b8fd6 #8ab5eb #3a6ab6 #f9f5e9",
+"purple": "#ebe4f9 #d3ccde #684bac #6f53b6 #f6f1e4 #351c64 #b39ee6 #896ece #c6b4ec #a086de #876ccc #262420 #8a6fce #b29de5 #684bac #f9f5e9",
+"gray": "#eceef1 #d4d5d7 #596068 #616871 #f6f1e4 #292e34 #b0b5bd #7d848d #c8ccd2 #969da6 #7b828b #262420 #7e858e #aeb4bb #596068 #f9f5e9",
+"original": "#d6e8d6 #bdcfbd #3d322c #5e524b #f6f1e4 #201813 #8d8279 #71655c #c9beb2 #ac9f91 #6f635b #262420 #72655d #8d8179 #574d45 #f9f5e9"
 }

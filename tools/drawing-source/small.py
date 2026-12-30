@@ -19,13 +19,18 @@ CASTERS  = {'head','front','wing','flip'}          # only these flaps cast it
 ONE_TONE = 330     # flaps smaller than this are a single plane
 ISLAND   = 190     # planes smaller than this melt into their neighbour
 HEAD     = 1.16    # heads are enlarged by this much, pivoting at the neck
-HEADSET  = {'head','ear','ears','farear','face','muzzle','mouth','jaw','brow','bill','beak','crest','horn','horns','farhorn',
+HEADSET  = {'head','earfold','ear','ears','farear','face','muzzle','mouth','jaw','brow','bill','beak','crest','horn','horns','farhorn',
             'antler','farantler','antlers','tuft','eyes','eye','tusk','tooth','trunk','upper','lower','teethU','teethL'}
 
 # Hand trims for busy animals.
 #   drop: flaps to leave out   nodet: flaps that lose their details
 #   thin: flaps kept thin   flat: single-plane flaps   head/eye: own scale   marks: replacement details
 TWEAKS = {
+ 'zorro-gris':  dict(exact=True, eye=1.25),
+ 'pacu':        dict(drop=('scales',)),
+ 'tatu-carreta': dict(exact=True),
+ 'vizcacha':    dict(exact=True),
+ 'tapir':       dict(exact=True, head=1.04, thin=('foot','mane','legs','belly')),
  'tucan':       dict(exact=True, head=1, eye=1, thin=('ridge','band','feet')),
  'tortuga':     dict(exact=True, thin=('claws','lid','shell'), head=1),
  'yaguarete': dict(exact=True, head=1.12, thin=('eyes',), drop=('whiskers',)),
@@ -62,7 +67,6 @@ TWEAKS = {
  'chinchillon': dict(drop=('whiskers',)),
  'gato-andino': dict(exact=True, head=1.08, drop=('whiskers',)),
  'aguara-pope': dict(drop=('whiskers',)),
- 'vizcacha':    dict(flat=('foot','arm')),
  'surubi':      dict(eye=1.15),
  'delfin-franciscana': dict(keep=('eye',)),
  'tonina-overa':dict(keep=('eye',)),
