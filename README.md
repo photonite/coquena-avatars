@@ -134,13 +134,13 @@ What the library adds to your app, minified and gzipped, including the 0.6 kB of
 | Animals | face | small | full |
 |---|---|---|---|
 | 1 animal | 2.3 kB | 3.1 kB | 6.8 kB |
-| 5 animals | 8.6 kB | 13 kB | 33 kB |
+| 5 animals | 8.7 kB | 14 kB | 33 kB |
 | 10 animals | 13 kB | 19 kB | 49 kB |
 | 20 animals | 23 kB | 33 kB | 95 kB |
 | 17 others | 25 kB | 29 kB | 85 kB |
 | 34 birds | 22 kB | 42 kB | 129 kB |
-| 56 mammals | 59 kB | 83 kB | 247 kB |
-| 107 animals | 104 kB | 149 kB | 459 kB |
+| 56 mammals | 60 kB | 83 kB | 246 kB |
+| 107 animals | 104 kB | 150 kB | 459 kB |
 
 The rows for 1 to 20 animals use a mix; yours will vary a little with the animals you pick. The tests check these sizes on every change.
 

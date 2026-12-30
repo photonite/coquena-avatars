@@ -58,7 +58,7 @@ TWEAKS = {
  'puma':        dict(exact=True, head=1.12, thin=('eyes',), drop=('whiskers','jaw')),
  'gato-montes': dict(exact=True, drop=('whiskers',)),
  'aguara-guazu': dict(head=1.08),
- 'carpincho':   dict(head=1, eye=1.2, drop=('crown','backfold')),
+ 'carpincho':   dict(exact=True, head=1.08, eye=1),
  'aguila-harpia': dict(eye=1.1, drop=('claws',)),
  'llama':       dict(exact=True),
  'mara':        dict(exact=True),
